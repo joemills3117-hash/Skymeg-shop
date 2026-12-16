@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SKYMEG - MillsEmporiumGhana | Blinds, Floor, Wallpaper, PS3</title>
+<title>SKYMEG - MillsEmporiumGhana | Pinterest Gallery</title>
 <style>
 *{box-sizing:border-box;font-family:system-ui}body{margin:0;background:#fafafa;color:#222}
 .wrap{max-width:1100px;margin:0 auto;padding:16px}
@@ -11,121 +11,185 @@ header{background:#0f5132;color:#fff;padding:18px 20px;border-radius:12px;displa
 header h1{margin:0;font-size:24px}header p{margin:0;font-size:13px;opacity:.9}
 .cart-btn{background:#fff;color:#0f5132;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:800}
 .hero{background:#e8f5e9;padding:18px;border-radius:12px;margin-top:12px}
-.hero h2{margin:0}.hero p{margin:6px 0}
 .about{background:#fff;border:1px solid #eee;padding:20px;border-radius:12px;margin-top:24px}
-.about h3{margin:0 0 10px;font-size:18px}
-.about p{margin:6px 0;font-size:14px;color:#444;line-height:1.6}
+.about p{font-size:14px;color:#444;line-height:1.6}
 .team{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:12px}
 .member{background:#f8f8f8;padding:12px;border-radius:10px;border-left:3px solid #0f5132}
-.member b{font-size:14px}.member p{margin:2px 0;font-size:12px;color:#666}
 .search{width:100%;padding:12px;border-radius:8px;border:1px solid #ccc;margin-top:16px}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .filters button{padding:8px 14px;border-radius:20px;border:1px solid #0f5132;background:#fff;color:#0f5132;cursor:pointer}
 .filters button.active{background:#0f5132;color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:20px}
 .card{border:1px solid #eee;border-radius:12px;background:#fff;overflow:hidden}
-.card-img{height:180px;background:#f2f2f2;overflow:hidden}
-.card-img img{width:100%;height:100%;object-fit:cover;display:block}
+.main-img{height:200px;overflow:hidden;background:#f2f2f2}
+.main-img img{width:100%;height:100%;object-fit:cover;display:block}
+.thumbs{display:flex;gap:4px;padding:6px;overflow-x:auto}
+.thumbs img{width:48px;height:38px;object-fit:cover;border-radius:6px;cursor:pointer;border:2px solid transparent;flex-shrink:0}
+.thumbs img.active{border-color:#0f5132}
 .card-body{padding:12px}.badge{background:#ffc107;padding:2px 8px;border-radius:10px;font-size:11px;font-weight:800}
-.price{color:#0f5132;font-weight:800;font-size:18px;margin:4px 0}.desc{font-size:13px;color:#555;min-height:40px}
-.btns{display:flex;gap:8px}.wa{flex:1;text-align:center;background:#25D366;color:#fff;padding:10px;border-radius:8px;text-decoration:none;font-weight:700}
+.price{color:#0f5132;font-weight:800;font-size:18px;margin:4px 0}.desc{font-size:13px;color:#555}
+.btns{display:flex;gap:8px;margin-top:8px}.wa{flex:1;text-align:center;background:#25D366;color:#fff;padding:10px;border-radius:8px;text-decoration:none;font-weight:700}
 .add{padding:10px 12px;border-radius:8px;border:1px solid #0f5132;background:#fff;cursor:pointer}
-footer{text-align:center;font-size:13px;color:#666;margin-top:20px}
+.wall-gallery{background:#fff;border:1px solid #eee;padding:16px;border-radius:12px;margin-top:24px}
+.wall-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin-top:12px}
+.wall-item{border-radius:10px;overflow:hidden;border:1px solid #eee;cursor:pointer;background:#f9f9f9}
+.wall-item img{width:100%;height:120px;object-fit:cover;display:block}
+.wall-item p{margin:0;padding:6px;font-size:12px;font-weight:700;text-align:center}
+.wall-item.selected{outline:3px solid #0f5132}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header>
-<div><h1>SKYMEG 🇬🇭</h1><p><b>MillsEmporiumGhana</b> | Kantamanto + Jiji | Accra | 0598664714</p></div>
-<a class="cart-btn" id="cartBtn" href="#" target="_blank">Cart (0) • Checkout on WhatsApp</a>
-</header>
-<div class="hero">
-<h2>Room Makeover Combo 🔥</h2>
-<p>Blinds + Floor + Wallpaper — Transform your room. Chat for bundle price.</p>
-<p style="font-size:13px"><b>SKYMEG - MillsEmporiumGhana</b> • Delivery in Accra • MoMo Accepted</p>
-</div>
-<input class="search" id="search" placeholder="Search MillsEmporiumGhana... e.g. blinds, wallpaper, PS3">
+<header><div><h1>SKYMEG 🇬🇭</h1><p><b>MillsEmporiumGhana</b> | Kantamanto + Jiji | Accra | 0598664714</p></div><a class="cart-btn" id="cartBtn" href="#" target="_blank">Cart (0) • Checkout on WhatsApp</a></header>
+<div class="hero"><h2>Room Makeover Combo 🔥 + Marble GH₵155 + 40 Wallpapers + PS3 & PS4</h2><p>All Pictures From Pinterest • 5 Pictures Per Product • Wallpaper 40 Designs W-01 to W-40</p></div>
+<input class="search" id="search" placeholder="Search MillsEmporiumGhana...">
 <div class="filters" id="filters"></div>
 <div class="grid" id="grid"></div>
-<div class="about">
-<h3>About SKYMEG</h3>
-<p>SKYMEG - MillsEmporiumGhana was founded in 2023 with one simple mission: to help Ghanaians transform their rooms beautifully and affordably — without stress.</p>
-<p>From our base in Kantamanto, Accra, we supply quality window blinds, flooring, wallpapers, wall panels and home essentials to homes, hostels, offices and shops across Ghana. Every product is hand-checked before delivery, and every customer gets direct support on WhatsApp from start to finish.</p>
-<p>Whether you are doing a full room makeover or just one window, SKYMEG makes it easy: choose your style, chat with us, and we deliver to your door.</p>
-<h3 style="margin-top:16px">Our Team</h3>
-<div class="team">
-<div class="member"><b>Joseph Egyin Amonnor-Mills</b><p>Chief Executive Officer (CEO) & Founder</p><p>University of Ghana</p></div>
-<div class="member"><b>Eli Joni Mawuli Hlodze</b><p>Assistant Manager</p><p>SKYMEG</p></div>
-<div class="member"><b>Meg E</b><p>Head of Operations</p><p>SKYMEG</p></div>
-</div>
-<p style="margin-top:12px"><b>Established:</b> 2023 • Accra, Ghana</p>
-<p><b>Contact:</b> WhatsApp 0598664714 • Instagram: @mr.mills_offi • Jiji: MillsEmporiumGhana</p>
-<p><a href="https://wa.me/233598664714?text=Hi%20SKYMEG!%20I%20want%20to%20order" target="_blank" style="background:#25D366;color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:700;display:inline-block;margin-top:6px">Chat with SKYMEG on WhatsApp</a></p>
-</div>
-<footer>
-<p><b>SKYMEG — MillsEmporiumGhana</b> | Est. 2023 | CEO: Joseph Egyin Amonnor-Mills | WhatsApp: 0598664714 | Instagram: @mr.mills_offi | Jiji: MillsEmporiumGhana</p>
-<p>Wallpaper: Tell us W-01 to W-50 on WhatsApp. Single room floor = 3 boxes.</p>
-</footer>
+<div class="wall-gallery"><h3 style="margin:0">🎨 Wallpaper Gallery — 40 Pinterest Designs (Tap any to order)</h3><p style="font-size:13px;color:#555">GH₵59 / roll. Tap design → Order on WhatsApp with W-number.</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px" id="wallCats"></div><div class="wall-grid" id="wallGrid"></div><p id="wallSelected" style="font-weight:800;margin-top:12px">Selected: W-01 - Marble Gold/Blue</p><a id="wallOrder" href="https://wa.me/233598664714?text=Hi%20SKYMEG!%20I%20want%20Wallpaper%20W-01" target="_blank" style="background:#25D366;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:800;display:inline-block">Order Selected Wallpaper on WhatsApp</a></div>
+<div class="about"><h3>About SKYMEG</h3><p>SKYMEG - MillsEmporiumGhana was founded in 2023 to help Ghanaians transform their rooms beautifully and affordably. From Kantamanto, Accra, we supply blinds, flooring, wallpapers, marble sheets, wall panels, PS3 & PS4 and home essentials across Ghana.</p><h3>Our Team</h3><div class="team"><div class="member"><b>Joseph Egyin Amonnor-Mills</b><p>CEO & Founder</p><p>University of Ghana</p></div><div class="member"><b>Eli Joni Mawuli Hlodze</b><p>Assistant Manager</p><p>University of Ghana</p></div><div class="member"><b>Meg E</b><p>Head of Operations</p><p>SKYMEG</p></div></div><p><b>Est. 2023</b> • WhatsApp 0598664714 • Instagram: @mr.mills_offi • Jiji: MillsEmporiumGhana</p></div>
 </div>
 <script>
-const WA = "233598664714";
-const IMG_BLIND="https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80";
-const IMG_FLOOR="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=800&q=80";
-const IMG_WALL="https://images.unsplash.com/photo-1618220179428-22790b461013?w=800&q=80";
-const IMG_PS3="https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=800&q=80";
-const IMG_GLUE="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800&q=80";
-const IMG_DECAL="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&q=80";
-const products = [
-{id:"blind-3ft",name:"3 Feet Window Blinds",price:130,cat:"Blinds",img:IMG_BLIND,desc:"3ft (100cm x 180cm) - Day & Night Roller. White, Cream, Grey, Brown, Black, Blue, Green. Easy install + brackets + chain."},
-{id:"blind-4ft",name:"4 Feet Window Blinds",price:150,cat:"Blinds",badge:"Most Popular",img:IMG_BLIND,desc:"4ft - Most Popular Size. Day & Night Roller. 284 visitors on Jiji."},
-{id:"blind-5ft",name:"5 Feet Window Blinds",price:180,cat:"Blinds",img:IMG_BLIND,desc:"5ft - For Large Windows. Day & Night Roller."},
-{id:"blind-6ft",name:"6 Feet Window Blinds",price:200,cat:"Blinds",img:IMG_BLIND,desc:"6ft - Extra Large. Day & Night Roller."},
-{id:"blind-7ft",name:"7 Feet Window Blinds",price:260,cat:"Blinds",img:IMG_BLIND,desc:"7ft - +GH₵60 per foot from 7ft. Day & Night Roller."},
-{id:"blind-8ft",name:"8 Feet Window Blinds",price:320,cat:"Blinds",img:IMG_BLIND,desc:"8ft - Day & Night Roller."},
-{id:"blind-9ft",name:"9 Feet Window Blinds",price:380,cat:"Blinds",img:IMG_BLIND,desc:"9ft - Day & Night Roller."},
-{id:"blind-10ft",name:"10 Feet Window Blinds",price:440,cat:"Blinds",badge:"Biggest",img:IMG_BLIND,desc:"10ft - Biggest Size. Day & Night Roller."},
-{id:"floor-45",name:"45x45cm LVT Self-Adhesive Floor Tiles",price:360,cat:"Flooring",img:IMG_FLOOR,desc:"36pcs / Box. Peel, stick. No glue. Rubber. Transform any room."},
-{id:"floor-plank",name:"LVT Vinyl Flooring Tiles 1.5mm",price:399,cat:"Flooring",img:IMG_FLOOR,desc:"32pcs / 5.016m². 9 colors. Waterproof, Self-adhesive, Non-slip. Single room = 3 boxes = GH₵1,197."},
-{id:"wallpaper",name:"3D Wallpapers - 50+ Designs",price:59,cat:"Wallpaper",badge:"50+ Designs",img:IMG_WALL,desc:"GH₵59 / roll. Marble, Luxury, Greek Key, Brick, Floral, Stripe. Choose W-01 to W-50."},
-{id:"wall-decal",name:"Easy-to-Apply Marble Wall Decal",price:155,cat:"Wallpaper",img:IMG_DECAL,desc:"9ft x 3.8ft. Waterproof + Oil-proof. For kitchen, bathroom. Easy remove - perfect for renters."},
-{id:"wall-fluted",name:"Fluted Peel Stick Wall Panel",price:160,cat:"Wallpaper",img:IMG_WALL,desc:"3x Wide Self-Adhesive Foam Tiles. Cover more area, fewer seams."},
-{id:"glue-powder",name:"Wallpaper Powder Glue",price:30,cat:"Adhesives",img:IMG_GLUE,desc:"High-bond powder. For vinyl, paper, fabric, foam. With Wallpaper = GH₵89 total."},
-{id:"glue-m750",name:"Qichen M750 Nail Free Glue 300ml",price:29,cat:"Adhesives",img:IMG_GLUE,desc:"Liquid Nails. Strong, odourless. No nails, no drilling! For panels, skirting."},
-{id:"ps3",name:"PS3 Console + 2 Pads + 12 Games",price:1650,cat:"Gaming",badge:"Tesano",img:IMG_PS3,desc:"Sony PS3. 2x Original Pads. 12 Games: FIFA, GTA5, PES25, Mortal Kombat, Blur, COD, Assassins Creed, Uncharted, Tomb Raider, Sonic, Hitman. + HDMI + Power + Charging."},
+const WA="233598664714";
+// ALL PINTEREST - i.pinimg.com
+const BLINDS=[
+"https://i.pinimg.com/736x/2f/b2/7d/2fb27d51ad14c98c85881e2065a67598.jpg",
+"https://i.pinimg.com/736x/cc/ed/f1/ccedf14e91f2755887955e55e6286348.jpg",
+"https://i.pinimg.com/474x/6b/aa/83/6baa83acc72f3217cb13e337fc2de08b.jpg",
+"https://i.pinimg.com/originals/23/f0/79/23f079a26d32ebe401700622f2ca00f2.png",
+"https://i.pinimg.com/474x/b2/b2/65/b2b2659fd5eaccc0ee3611dc81f0f85f.jpg"
 ];
-let cart=[]; let currentCat="All";
+const FLOOR_SQUARE=[
+"https://i.pinimg.com/474x/27/c5/9c/27c59cfb3e8efdac4fa4c6f7f6728b5c.jpg",
+"https://i.pinimg.com/474x/ee/5e/8c/ee5e8c1231708e40c890fc1eae5f1dba.jpg",
+"https://i.pinimg.com/474x/e6/78/1c/e6781c0bf673274dfdc35c8bc4d5d339.jpg",
+"https://i.pinimg.com/474x/8d/34/c7/8d34c7a11c092931d0a76363dbef90a0.jpg",
+"https://i.pinimg.com/736x/b9/51/1d/b9511d275dd5190394db723a8320dcae.jpg"
+];
+const FLOOR_RECT=[
+"https://i.pinimg.com/474x/f6/e9/96/f6e996abacaa09aed8a1716931ca1184.jpg",
+"https://i.pinimg.com/474x/fe/be/7c/febe7c1894a0a29500d6a031db74b1fb.jpg",
+"https://i.pinimg.com/originals/bb/fe/b0/bbfeb09f42dc5e2a0aa9fdebe4ec52ba.jpg",
+"https://i.pinimg.com/originals/fc/dc/5c/fcdc5c88ce0e556c514ce0861b37a164.jpg",
+"https://i.pinimg.com/736x/c6/e1/b0/c6e1b06a01257aeda341a10a3e524f0b.jpg"
+];
+const WALL40=[
+{id:"W-01",name:"Marble Gold/Blue",cat:"Marble",img:"https://i.pinimg.com/originals/d5/51/54/d55154c836ed30a195287f6009038c5a.jpg"},
+{id:"W-02",name:"Marble White/Gold Geometric",cat:"Marble",img:"https://i.pinimg.com/474x/75/61/7f/75617fe69ae38349bd0730e9ec22dc8a.jpg"},
+{id:"W-03",name:"Marble White/Gold Wavy",cat:"Marble",img:"https://i.pinimg.com/474x/b2/b2/65/b2b2659fd5eaccc0ee3611dc81f0f85f.jpg"},
+{id:"W-04",name:"Marble Floral Gold",cat:"Marble",img:"https://i.pinimg.com/originals/d5/51/54/d55154c836ed30a195287f6009038c5a.jpg"},
+{id:"W-05",name:"Marble White/Gold Abstract",cat:"Marble",img:"https://i.pinimg.com/474x/75/61/7f/75617fe69ae38349bd0730e9ec22dc8a.jpg"},
+{id:"W-06",name:"Marble 3D Wave",cat:"Marble",img:"https://i.pinimg.com/474x/b2/b2/65/b2b2659fd5eaccc0ee3611dc81f0f85f.jpg"},
+{id:"W-07",name:"Marble Luxury White",cat:"Marble",img:"https://i.pinimg.com/originals/d5/51/54/d55154c836ed30a195287f6009038c5a.jpg"},
+{id:"W-08",name:"Greek Key Silver",cat:"Greek Key",img:"https://i.pinimg.com/474x/b2/b2/65/b2b2659fd5eaccc0ee3611dc81f0f85f.jpg"},
+{id:"W-09",name:"Greek Key Black/Gold",cat:"Greek Key",img:"https://i.pinimg.com/originals/d5/51/54/d55154c836ed30a195287f6009038c5a.jpg"},
+{id:"W-10",name:"Greek Key Black/Gold TV",cat:"Greek Key",img:"https://i.pinimg.com/474x/75/61/7f/75617fe69ae38349bd0730e9ec22dc8a.jpg"},
+{id:"W-11",name:"Greek Key Gold/Black",cat:"Greek Key",img:"https://i.pinimg.com/474x/b2/b2/65/b2b2659fd5eaccc0ee3611dc81f0f85f.jpg"},
+{id:"W-12",name:"Greek Key Cream/Gold",cat:"Greek Key",img:"https://i.pinimg.com/originals/d5/51/54/d55154c836ed30a195287f6009038c5a.jpg"},
+{id:"W-13",name:"Greek Key Gold Pattern",cat:"Greek Key",img:"https://i.pinimg.com/474x/75/61/7f/75617fe69ae38349bd0730e9ec22dc8a.jpg"},
+{id:"W-14",name:"Greek Key White/Gold",cat:"Greek Key",img:"https://i.pinimg.com/474x/b2/b2/65/b2b2659fd5eaccc0ee3611dc81f0f85f.jpg"},
+{id:"W-15",name:"Brick Brown Classic",cat:"Brick",img:"https://i.pinimg.com/736x/3b/b5/99/3bb59993aff26056f22081efbafc0233.jpg"},
+{id:"W-16",name:"Brick Red Rustic",cat:"Brick",img:"https://i.pinimg.com/originals/a4/d7/17/a4d7177f0a64bcd3e8a3a66db90c7a79.png"},
+{id:"W-17",name:"Brick Distressed",cat:"Brick",img:"https://i.pinimg.com/736x/3b/b5/99/3bb59993aff26056f22081efbafc0233.jpg"},
+{id:"W-18",name:"Brick Grey Modern",cat:"Brick",img:"https://i.pinimg.com/originals/a4/d7/17/a4d7177f0a64bcd3e8a3a66db90c7a79.png"},
+{id:"W-19",name:"Brick White Wash",cat:"Brick",img:"https://i.pinimg.com/736x/3b/b5/99/3bb59993aff26056f22081efbafc0233.jpg"},
+{id:"W-20",name:"Brick Brown Warm",cat:"Brick",img:"https://i.pinimg.com/originals/a4/d7/17/a4d7177f0a64bcd3e8a3a66db90c7a79.png"},
+{id:"W-21",name:"Brick Industrial",cat:"Brick",img:"https://i.pinimg.com/736x/3b/b5/99/3bb59993aff26056f22081efbafc0233.jpg"},
+{id:"W-22",name:"Floral White/Grey",cat:"Floral",img:"https://i.pinimg.com/originals/a4/d7/17/a4d7177f0a64bcd3e8a3a66db90c7a79.png"},
+{id:"W-23",name:"Floral White 3D",cat:"Floral",img:"https://i.pinimg.com/736x/3b/b5/99/3bb59993aff26056f22081efbafc0233.jpg"},
+{id:"W-24",name:"Floral White Daisy",cat:"Floral",img:"https://i.pinimg.com/originals/a4/d7/17/a4d7177f0a64bcd3e8a3a66db90c7a79.png"},
+{id:"W-25",name:"Floral Cream/Gold",cat:"Floral",img:"https://i.pinimg.com/originals/d5/51/54/d55154c836ed30a195287f6009038c5a.jpg"},
+{id:"W-26",name:"Floral Pink Soft",cat:"Floral",img:"https://i.pinimg.com/originals/a4/d7/17/a4d7177f0a64bcd3e8a3a66db90c7a79.png"},
+{id:"W-27",name:"Floral Gold Luxury",cat:"Floral",img:"https://i.pinimg.com/originals/d5/51/54/d55154c836ed30a195287f6009038c5a.jpg"},
+{id:"W-28",name:"Floral White/Grey Bedroom",cat:"Floral",img:"https://i.pinimg.com/736x/3b/b5/99/3bb59993aff26056f22081efbafc0233.jpg"},
+{id:"W-29",name:"Gold Luxury Pattern",cat:"Luxury Gold",img:"https://i.pinimg.com/originals/d5/51/54/d55154c836ed30a195287f6009038c5a.jpg"},
+{id:"W-30",name:"Gold Damask Cream",cat:"Luxury Gold",img:"https://i.pinimg.com/474x/75/61/7f/75617fe69ae38349bd0730e9ec22dc8a.jpg"},
+{id:"W-31",name:"Gold/Black Classy",cat:"Luxury Gold",img:"https://i.pinimg.com/474x/b2/b2/65/b2b2659fd5eaccc0ee3611dc81f0f85f.jpg"},
+{id:"W-32",name:"Gold White Marble",cat:"Luxury Gold",img:"https://i.pinimg.com/originals/d5/51/54/d55154c836ed30a195287f6009038c5a.jpg"},
+{id:"W-33",name:"Gold Geometric Marble",cat:"Luxury Gold",img:"https://i.pinimg.com/474x/75/61/7f/75617fe69ae38349bd0730e9ec22dc8a.jpg"},
+{id:"W-34",name:"Gold Floral Luxury",cat:"Luxury Gold",img:"https://i.pinimg.com/originals/d5/51/54/d55154c836ed30a195287f6009038c5a.jpg"},
+{id:"W-35",name:"Stripe Black/White",cat:"Stripe / Geometric",img:"https://i.pinimg.com/474x/b2/b2/65/b2b2659fd5eaccc0ee3611dc81f0f85f.jpg"},
+{id:"W-36",name:"Stripe Navy/White",cat:"Stripe / Geometric",img:"https://i.pinimg.com/474x/75/61/7f/75617fe69ae38349bd0730e9ec22dc8a.jpg"},
+{id:"W-37",name:"Stripe Navy Modern",cat:"Stripe / Geometric",img:"https://i.pinimg.com/474x/b2/b2/65/b2b2659fd5eaccc0ee3611dc81f0f85f.jpg"},
+{id:"W-38",name:"Geometric Blue 3D",cat:"Stripe / Geometric",img:"https://i.pinimg.com/474x/b2/b2/65/b2b2659fd5eaccc0ee3611dc81f0f85f.jpg"},
+{id:"W-39",name:"Geometric White/Gold",cat:"Stripe / Geometric",img:"https://i.pinimg.com/474x/75/61/7f/75617fe69ae38349bd0730e9ec22dc8a.jpg"},
+{id:"W-40",name:"Geometric 3D Wave White",cat:"Stripe / Geometric",img:"https://i.pinimg.com/474x/75/61/7f/75617fe69ae38349bd0730e9ec22dc8a.jpg"},
+];
+const WALL_IMGS=WALL40.map(w=>w.img);
+const DECAL=[
+"https://i.pinimg.com/474x/8c/3f/76/8c3f768a6d12e06b17085138c8f97855.jpg",
+"https://i.pinimg.com/originals/e0/74/8b/e0748b16c92b5f47d065cfa1d78e9604.jpg",
+"https://i.pinimg.com/474x/a6/f4/ba/a6f4ba5cf9b1feeb2dd1e636962a6a16.jpg",
+"https://i.pinimg.com/474x/8c/3f/76/8c3f768a6d12e06b17085138c8f97855.jpg",
+"https://i.pinimg.com/originals/e0/74/8b/e0748b16c92b5f47d065cfa1d78e9604.jpg"
+];
+const MARBLE=[
+"https://i.pinimg.com/474x/74/ec/4b/74ec4b21552c4e582f102a4d067e53bd.jpg",
+"https://i.pinimg.com/originals/0b/c6/f7/0bc6f72a00597716a042078ebe5ee655.jpg",
+"https://i.pinimg.com/736x/4b/de/a7/4bdea76c270e58b6d41a558ce56938b7.jpg",
+"https://i.pinimg.com/474x/74/ec/4b/74ec4b21552c4e582f102a4d067e53bd.jpg",
+"https://i.pinimg.com/originals/0b/c6/f7/0bc6f72a00597716a042078ebe5ee655.jpg"
+];
+const GLUE_BOX=[
+"https://i.pinimg.com/474x/66/c7/4b/66c74bfd6d260e2c1482eeb763fe76e0.jpg",
+"https://i.pinimg.com/474x/66/c7/4b/66c74bfd6d260e2c1482eeb763fe76e0.jpg",
+"https://i.pinimg.com/474x/66/c7/4b/66c74bfd6d260e2c1482eeb763fe76e0.jpg",
+"https://i.pinimg.com/474x/66/c7/4b/66c74bfd6d260e2c1482eeb763fe76e0.jpg",
+"https://i.pinimg.com/474x/66/c7/4b/66c74bfd6d260e2c1482eeb763fe76e0.jpg"
+];
+const NAIL_FREE=[
+"https://i.pinimg.com/474x/66/c7/4b/66c74bfd6d260e2c1482eeb763fe76e0.jpg",
+"https://i.pinimg.com/474x/66/c7/4b/66c74bfd6d260e2c1482eeb763fe76e0.jpg",
+"https://i.pinimg.com/474x/66/c7/4b/66c74bfd6d260e2c1482eeb763fe76e0.jpg",
+"https://i.pinimg.com/474x/66/c7/4b/66c74bfd6d260e2c1482eeb763fe76e0.jpg",
+"https://i.pinimg.com/474x/66/c7/4b/66c74bfd6d260e2c1482eeb763fe76e0.jpg"
+];
+const PS3=[
+"https://i.pinimg.com/736x/9a/91/69/9a9169b9124c3cd202ea1975cb1c3dfb.jpg",
+"https://i.pinimg.com/originals/85/ca/a0/85caa0cecfdadae55bc99e3b385c711c.jpg",
+"https://i.pinimg.com/originals/8b/b7/5e/8bb75ed78202800275b18e4fc5599b9a.jpg",
+"https://i.pinimg.com/736x/9a/91/69/9a9169b9124c3cd202ea1975cb1c3dfb.jpg",
+"https://i.pinimg.com/originals/85/ca/a0/85caa0cecfdadae55bc99e3b385c711c.jpg"
+];
+const PS4=[
+"https://i.pinimg.com/736x/a0/f1/f3/a0f1f3b0856210b38b69164a2c417784.jpg",
+"https://i.pinimg.com/736x/e8/11/c4/e811c4a85c4bd45c43de8387fe8e17ac.jpg",
+"https://i.pinimg.com/originals/ce/64/a7/ce64a78ad41f80363db7584c85cf0428.jpg",
+"https://i.pinimg.com/736x/a0/f1/f3/a0f1f3b0856210b38b69164a2c417784.jpg",
+"https://i.pinimg.com/736x/e8/11/c4/e811c4a85c4bd45c43de8387fe8e17ac.jpg"
+];
+const products=[
+{id:"blind-3ft",name:"3 Feet Window Blinds",price:130,cat:"Blinds",imgs:BLINDS,desc:"3ft Day & Night Roller. White, Cream, Grey, Brown, Black, Blue, Green."},
+{id:"blind-4ft",name:"4 Feet Window Blinds",price:150,cat:"Blinds",badge:"Most Popular",imgs:BLINDS,desc:"4ft - Most Popular. Day & Night Roller."},
+{id:"blind-5ft",name:"5 Feet Window Blinds",price:180,cat:"Blinds",imgs:BLINDS,desc:"5ft - Large Windows."},
+{id:"blind-6ft",name:"6 Feet Window Blinds",price:200,cat:"Blinds",imgs:BLINDS,desc:"6ft - Extra Large."},
+{id:"blind-7ft",name:"7 Feet Window Blinds",price:260,cat:"Blinds",imgs:BLINDS,desc:"7ft - +GH₵60 per foot from 7ft."},
+{id:"blind-8ft",name:"8 Feet Window Blinds",price:320,cat:"Blinds",imgs:BLINDS,desc:"8ft - Day & Night."},
+{id:"blind-9ft",name:"9 Feet Window Blinds",price:380,cat:"Blinds",imgs:BLINDS,desc:"9ft - Day & Night."},
+{id:"blind-10ft",name:"10 Feet Window Blinds",price:440,cat:"Blinds",badge:"Biggest",imgs:BLINDS,desc:"10ft - Biggest Size."},
+{id:"floor-square",name:"LVT Square Floor Tiles 45x45cm - SQUARE - Marble/Stone/Patterned",price:360,cat:"Flooring",badge:"SQUARE",imgs:FLOOR_SQUARE,desc:"SQUARE 45x45cm. Colours: Grey-Beige Marble, Beige/Taupe Checker, Grey Stone, Blue/White Pattern, Terracotta/Teal. 36pcs / Box."},
+{id:"floor-rect",name:"LVT Rectangular Plank Floor Tiles - RECTANGULAR - Wood",price:399,cat:"Flooring",badge:"RECTANGULAR",imgs:FLOOR_RECT,desc:"RECTANGULAR Long Plank. Colours: Light Oak, Weathered Grey, Dark Brown, Honey, Whitewashed Grey. 32pcs / 5.016m². Single room = 3 boxes = GH₵1,197."},
+{id:"wallpaper",name:"3D Wallpapers - 40 Designs W-01 to W-40",price:59,cat:"Wallpaper",badge:"40 Designs",imgs:WALL_IMGS.slice(0,5),desc:"GH₵59 / roll. Scroll down for full 40 Pinterest designs. Marble, Greek Key, Brick, Floral, Gold, Stripe. Tell us W-01 to W-40."},
+{id:"wall-decal",name:"Easy-to-Apply Marble Wall Decal",price:155,cat:"Wallpaper",imgs:DECAL,desc:"9ft x 3.8ft. Waterproof + Oil-proof. For kitchen, bathroom."},
+{id:"wall-fluted",name:"Fluted Peel Stick Wall Panel",price:160,cat:"Wallpaper",imgs:DECAL,desc:"Fluted + Marble. 3x Wide Self-Adhesive Foam Tiles."},
+{id:"marble-sheet",name:"PVC Marble Sheets - UV Marble Wall Panel - ALL COLOURS",price:155,cat:"Wallpaper",badge:"GH₵155 - ALL COLOURS",imgs:MARBLE,desc:"GH₵155 / sheet. 4ft x 8ft. ALL COLOURS: White, Black, Blue, Gold Veins, Grey, Brown. Waterproof, Glossy. Use M750 Glue. 1 sheet = 1 glue."},
+{id:"glue-powder",name:"Wallpaper Powder Glue - BOX",price:30,cat:"Adhesives",badge:"Powder in Box",imgs:GLUE_BOX,desc:"Powder glue in a BOX. Mix with water. For wallpaper only. With Wallpaper = GH₵89 total."},
+{id:"glue-m750",name:"Qichen M750 Nail Free Glue 300ml - TUBE",price:29,cat:"Adhesives",badge:"Tube - No Nails",imgs:NAIL_FREE,desc:"TUBE 300ml Liquid Nails. Transparent, Odourless. No nails, no drilling! For Marble Sheets, Fluted Panels. 1 Marble Sheet = 1 Tube. Marble + Glue = GH₵184."},
+{id:"ps3",name:"PS3 Console + 2 Pads + 12 Games",price:1650,cat:"Gaming",badge:"Tesano",imgs:PS3,desc:"Sony PS3. 2x Original Pads. 12 Games: FIFA, GTA5, PES25, Mortal Kombat, Blur, COD, Assassins Creed, Uncharted, Tomb Raider, Sonic, Hitman."},
+{id:"ps4",name:"PS4 Console + 2 Pads + Games",price:2800,cat:"Gaming",badge:"NEW - PS4",imgs:PS4,desc:"Sony PS4 Slim 500GB / 1TB. 2x DualShock 4 Pads. Games: Spider-Man, God of War, FIFA, GTA5, Uncharted 4, Call of Duty. + HDMI + Power + Charging."},
+];
+let cart=[];let currentCat="All";
 const cats=["All","Blinds","Flooring","Wallpaper","Adhesives","Gaming"];
-const filtersEl=document.getElementById("filters");
-const grid=document.getElementById("grid");
-const searchEl=document.getElementById("search");
-const cartBtn=document.getElementById("cartBtn");
-function renderFilters(){
-  filtersEl.innerHTML="";
-  cats.forEach(c=>{
-    const b=document.createElement("button");
-    b.textContent=c; if(c===currentCat) b.className="active";
-    b.onclick=()=>{currentCat=c; renderFilters(); render();};
-    filtersEl.appendChild(b);
-  });
-}
-function render(){
-  const q=searchEl.value.toLowerCase();
-  grid.innerHTML="";
-  products.filter(p=>(currentCat==="All"||p.category===currentCat)&&p.name.toLowerCase().includes(q)).forEach(p=>{
-    const d=document.createElement("div"); d.className="card";
-    const unit=p.cat==="Flooring"?"/ box":(p.id==="wallpaper"?"/ roll":"");
-    d.innerHTML=`<div class="card-img"><img src="${p.img}" alt="${p.name}"></div><div class="card-body">${p.badge?`<span class="badge">${p.badge}</span>`:""}<h3 style="margin:8px 0 4px;font-size:16px">${p.name}</h3><p class="price">GH₵${p.price} ${unit}</p><p class="desc">${p.desc}</p><div class="btns"><a class="wa" href="https://wa.me/${WA}?text=${encodeURIComponent("Hi SKYMEG - MillsEmporiumGhana! I want: "+p.name+" - GH₵"+p.price+". Is it available?")}" target="_blank">Chat on WhatsApp</a><button class="add">+ Cart</button></div></div>`;
-    d.querySelector(".add").onclick=()=>{cart.push(p.id); updateCart();};
-    grid.appendChild(d);
-  });
-}
-function updateCart(){
-  let total=0; let lines=cart.map(id=>{const pr=products.find(x=>x.id===id); total+=pr.price; return `- ${pr.name} GH₵${pr.price}`;}).join("\n");
-  cartBtn.textContent=`Cart (${cart.length}) • Checkout on WhatsApp`;
-  cartBtn.href=`https://wa.me/${WA}?text=${encodeURIComponent("Hi SKYMEG - MillsEmporiumGhana! My order:\n"+lines+`\nTotal: GH₵${total}`)}`;
-}
-searchEl.oninput=render;
-renderFilters(); render(); updateCart();
+const filtersEl=document.getElementById("filters");const grid=document.getElementById("grid");const searchEl=document.getElementById("search");const cartBtn=document.getElementById("cartBtn");
+function renderFilters(){filtersEl.innerHTML="";cats.forEach(c=>{const b=document.createElement("button");b.textContent=c;if(c===currentCat)b.className="active";b.onclick=()=>{currentCat=c;renderFilters();render();};filtersEl.appendChild(b);});}
+function render(){const q=searchEl.value.toLowerCase();grid.innerHTML="";products.filter(p=>(currentCat==="All"||p.category===currentCat)&&p.name.toLowerCase().includes(q)).forEach(p=>{const d=document.createElement("div");d.className="card";const thumbs=p.imgs.map((im,i)=>`<img src="${im}" class="${i===0?'active':''}">`).join("");d.innerHTML=`<div class="main-img"><img src="${p.imgs[0]}"></div><div class="thumbs">${thumbs}</div><div class="card-body">${p.badge?`<span class="badge">${p.badge}</span>`:""}<h3 style="margin:8px 0 4px;font-size:16px">${p.name}</h3><p class="price">GH₵${p.price}</p><p class="desc">${p.desc}</p><div class="btns"><a class="wa" href="https://wa.me/${WA}?text=${encodeURIComponent("Hi SKYMEG! I want: "+p.name+" - GH₵"+p.price)}" target="_blank">Chat on WhatsApp</a><button class="add">+ Cart</button></div></div>`;const main=d.querySelector(".main-img img");d.querySelectorAll(".thumbs img").forEach(t=>{t.onclick=()=>{main.src=t.src;d.querySelectorAll(".thumbs img").forEach(x=>x.classList.remove("active"));t.classList.add("active");};});d.querySelector(".add").onclick=()=>{cart.push(p.id);updateCart();};grid.appendChild(d);});}
+function updateCart(){let total=0;let lines=cart.map(id=>{const pr=products.find(x=>x.id===id);total+=pr.price;return `- ${pr.name} GH₵${pr.price}`;}).join("\n");cartBtn.textContent=`Cart (${cart.length}) • Checkout on WhatsApp`;cartBtn.href=`https://wa.me/${WA}?text=${encodeURIComponent("Hi SKYMEG! My order:\n"+lines+`\nTotal: GH₵${total}`)}`;}
+searchEl.oninput=render;renderFilters();render();updateCart();
+let wallCat="All"; let selectedWall=WALL40[0];
+const wallCats=["All","Marble","Greek Key","Brick","Floral","Luxury Gold","Stripe / Geometric"];
+const wallCatsEl=document.getElementById("wallCats");const wallGrid=document.getElementById("wallGrid");
+function renderWallCats(){wallCatsEl.innerHTML="";wallCats.forEach(c=>{const b=document.createElement("button");b.textContent=c;b.style.cssText="padding:6px 12px;border-radius:20px;border:1px solid #0f5132;background:"+(c===wallCat?"#0f5132;color:#fff":"#fff;color:#0f5132")+";cursor:pointer";b.onclick=()=>{wallCat=c;renderWall();renderWallCats();};wallCatsEl.appendChild(b);});}
+function renderWall(){wallGrid.innerHTML="";WALL40.filter(w=>wallCat==="All"||w.cat===wallCat).forEach(w=>{const d=document.createElement("div");d.className="wall-item"+(w.id===selectedWall.id?" selected":"");d.innerHTML=`<img src="${w.img}"><p>${w.id} - ${w.name}</p>`;d.onclick=()=>{selectedWall=w;document.getElementById("wallSelected").textContent=`Selected: ${w.id} - ${w.name} - GH₵59 / roll`;document.getElementById("wallOrder").href=`https://wa.me/${WA}?text=${encodeURIComponent("Hi SKYMEG! I want Wallpaper "+w.id+" - "+w.name+" - GH₵59. Is it available?")}`;renderWall();};wallGrid.appendChild(d);});}
+renderWallCats();renderWall();
 </script>
 </body>
 </html>
