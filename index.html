@@ -1,1 +1,115 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKYMEG - MillsEmporiumGhana | Blinds, Floor, Wallpaper, PS3</title>
+<style>
+*{box-sizing:border-box;font-family:system-ui}body{margin:0;background:#fafafa;color:#222}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+header{background:#0f5132;color:#fff;padding:18px 20px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+header h1{margin:0;font-size:24px}header p{margin:0;font-size:13px;opacity:.9}
+.cart-btn{background:#fff;color:#0f5132;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:800}
+.hero{background:#e8f5e9;padding:18px;border-radius:12px;margin-top:12px}
+.hero h2{margin:0}.hero p{margin:6px 0}
+.gm{background:#fff;border:2px solid #0f5132;padding:16px;border-radius:12px;margin-top:12px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.gm-photo{width:80px;height:80px;border-radius:50%;background:#0f5132;color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800;text-align:center;line-height:1.1}
+.gm h3{margin:0}.gm p{margin:4px 0;font-size:13px}
+.search{width:100%;padding:12px;border-radius:8px;border:1px solid #ccc;margin-top:16px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.filters button{padding:8px 14px;border-radius:20px;border:1px solid #0f5132;background:#fff;color:#0f5132;cursor:pointer}
+.filters button.active{background:#0f5132;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:20px}
+.card{border:1px solid #eee;border-radius:12px;background:#fff;overflow:hidden}
+.card-img{height:160px;background:#f2f2f2;display:flex;align-items:center;justify-content:center;font-size:50px}
+.card-body{padding:12px}.badge{background:#ffc107;padding:2px 8px;border-radius:10px;font-size:11px;font-weight:800}
+.price{color:#0f5132;font-weight:800;font-size:18px;margin:4px 0}.desc{font-size:13px;color:#555;min-height:40px}
+.btns{display:flex;gap:8px}.wa{flex:1;text-align:center;background:#25D366;color:#fff;padding:10px;border-radius:8px;text-decoration:none;font-weight:700}
+.add{padding:10px 12px;border-radius:8px;border:1px solid #0f5132;background:#fff;cursor:pointer}
+footer{text-align:center;font-size:13px;color:#666;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div><h1>SKYMEG 🇬🇭</h1><p><b>MillsEmporiumGhana</b> | Joseph Egyin Amonnor-Mills | Kantamanto + Jiji | Accra | 0598664714</p></div>
+<a class="cart-btn" id="cartBtn" href="#" target="_blank">Cart (0) • Checkout on WhatsApp</a>
+</header>
+<div class="hero">
+<h2>Room Makeover Combo 🔥</h2>
+<p>Blinds + Floor + Wallpaper — Transform your room. Chat for bundle price.</p>
+<p style="font-size:13px"><b>SKYMEG - MillsEmporiumGhana</b> • Level 100, University of Ghana • Delivery in Accra • MoMo Accepted</p>
+</div>
+<div class="gm">
+<div class="gm-photo">SKYMEG</div>
+<div>
+<h3>Joseph Egyin Amonnor-Mills — General Manager, SKYMEG</h3>
+<p><b>MillsEmporiumGhana</b> • Founder & General Manager • University of Ghana, Level 100</p>
+<p>“I personally handle every order — from Kantamanto to your door. Chat me directly on WhatsApp.” — Joseph Egyin Amonnor-Mills</p>
+<p><a href="https://wa.me/233598664714?text=Hi%20Joseph%20Egyin%20Amonnor-Mills%2C%20General%20Manager%20of%20SKYMEG!%20I%20want%20to%20order" target="_blank" style="background:#25D366;color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:700;display:inline-block;margin-top:6px">Chat with Joseph on WhatsApp</a> <span style="font-size:12px;color:#555">Instagram: @mr.mills_offi • Jiji: MillsEmporiumGhana</span></p>
+</div>
+</div>
+<input class="search" id="search" placeholder="Search MillsEmporiumGhana... e.g. blinds, wallpaper, PS3">
+<div class="filters" id="filters"></div>
+<div class="grid" id="grid"></div>
+<footer>
+<p><b>SKYMEG — MillsEmporiumGhana</b> | General Manager: Joseph Egyin Amonnor-Mills | Instagram: @mr.mills_offi | Jiji: MillsEmporiumGhana | WhatsApp: 0598664714</p>
+<p>Wallpaper: Tell us W-01 to W-50 on WhatsApp. Single room floor = 3 boxes.</p>
+</footer>
+</div>
+<script>
+const WA = "233598664714";
+const products = [
+{id:"blind-3ft",name:"3 Feet Window Blinds",price:130,cat:"Blinds",desc:"3ft (100cm x 180cm) - Day & Night Roller. White, Cream, Grey, Brown, Black, Blue, Green. Easy install + brackets + chain.",emoji:"🪟"},
+{id:"blind-4ft",name:"4 Feet Window Blinds",price:150,cat:"Blinds",badge:"Most Popular",desc:"4ft - Most Popular Size. Day & Night Roller. 284 visitors on Jiji.",emoji:"🪟"},
+{id:"blind-5ft",name:"5 Feet Window Blinds",price:180,cat:"Blinds",desc:"5ft - For Large Windows. Day & Night Roller.",emoji:"🪟"},
+{id:"blind-6ft",name:"6 Feet Window Blinds",price:200,cat:"Blinds",desc:"6ft - Extra Large. Day & Night Roller.",emoji:"🪟"},
+{id:"blind-7ft",name:"7 Feet Window Blinds",price:260,cat:"Blinds",desc:"7ft - +GH₵60 per foot from 7ft. Day & Night Roller.",emoji:"🪟"},
+{id:"blind-8ft",name:"8 Feet Window Blinds",price:320,cat:"Blinds",desc:"8ft - Day & Night Roller.",emoji:"🪟"},
+{id:"blind-9ft",name:"9 Feet Window Blinds",price:380,cat:"Blinds",desc:"9ft - Day & Night Roller.",emoji:"🪟"},
+{id:"blind-10ft",name:"10 Feet Window Blinds",price:440,cat:"Blinds",badge:"Biggest",desc:"10ft - Biggest Size. Day & Night Roller.",emoji:"🪟"},
+{id:"floor-45",name:"45x45cm LVT Self-Adhesive Floor Tiles",price:360,cat:"Flooring",desc:"36pcs / Box. Peel, stick. No glue. Rubber. Transform any room.",emoji:"🧱"},
+{id:"floor-plank",name:"LVT Vinyl Flooring Tiles 1.5mm",price:399,cat:"Flooring",desc:"32pcs / 5.016m². 9 colors. Waterproof, Self-adhesive, Non-slip. Single room = 3 boxes = GH₵1,197.",emoji:"🧱"},
+{id:"wallpaper",name:"3D Wallpapers - 50+ Designs",price:59,cat:"Wallpaper",badge:"50+ Designs",desc:"GH₵59 / roll. Marble, Luxury, Greek Key, Brick, Floral, Stripe. Choose W-01 to W-50.",emoji:"🧱"},
+{id:"wall-decal",name:"Easy-to-Apply Marble Wall Decal",price:155,cat:"Wallpaper",desc:"9ft x 3.8ft. Waterproof + Oil-proof. For kitchen, bathroom. Easy remove - perfect for renters.",emoji:"✨"},
+{id:"wall-fluted",name:"Fluted Peel Stick Wall Panel",price:160,cat:"Wallpaper",desc:"3x Wide Self-Adhesive Foam Tiles. Cover more area, fewer seams.",emoji:"🧱"},
+{id:"glue-powder",name:"Wallpaper Powder Glue",price:30,cat:"Adhesives",desc:"High-bond powder. For vinyl, paper, fabric, foam. With Wallpaper = GH₵89 total.",emoji:"🧴"},
+{id:"glue-m750",name:"Qichen M750 Nail Free Glue 300ml",price:29,cat:"Adhesives",desc:"Liquid Nails. Strong, odourless. No nails, no drilling! For panels, skirting.",emoji:"🧴"},
+{id:"ps3",name:"PS3 Console + 2 Pads + 12 Games",price:1650,cat:"Gaming",badge:"Tesano",desc:"Sony PS3. 2x Original Pads. 12 Games: FIFA, GTA5, PES25, Mortal Kombat, Blur, COD, Assassins Creed, Uncharted, Tomb Raider, Sonic, Hitman. + HDMI + Power + Charging.",emoji:"🎮"},
+];
+let cart=[]; let currentCat="All";
+const cats=["All","Blinds","Flooring","Wallpaper","Adhesives","Gaming"];
+const filtersEl=document.getElementById("filters");
+const grid=document.getElementById("grid");
+const searchEl=document.getElementById("search");
+const cartBtn=document.getElementById("cartBtn");
+function renderFilters(){
+  filtersEl.innerHTML="";
+  cats.forEach(c=>{
+    const b=document.createElement("button");
+    b.textContent=c; if(c===currentCat) b.className="active";
+    b.onclick=()=>{currentCat=c; renderFilters(); render();};
+    filtersEl.appendChild(b);
+  });
+}
+function render(){
+  const q=searchEl.value.toLowerCase();
+  grid.innerHTML="";
+  products.filter(p=>(currentCat==="All"||p.category===currentCat)&&p.name.toLowerCase().includes(q)).forEach(p=>{
+    const d=document.createElement("div"); d.className="card";
+    const unit=p.cat==="Flooring"?"/ box":(p.id==="wallpaper"?"/ roll":"");
+    d.innerHTML=`<div class="card-img">${p.emoji}</div><div class="card-body">${p.badge?`<span class="badge">${p.badge}</span>`:""}<h3 style="margin:8px 0 4px;font-size:16px">${p.name}</h3><p class="price">GH₵${p.price} ${unit}</p><p class="desc">${p.desc}</p><div class="btns"><a class="wa" href="https://wa.me/${WA}?text=${encodeURIComponent("Hi SKYMEG - MillsEmporiumGhana! I want: "+p.name+" - GH₵"+p.price+". Is it available?")}" target="_blank">Chat on WhatsApp</a><button class="add">+ Cart</button></div></div>`;
+    d.querySelector(".add").onclick=()=>{cart.push(p.id); updateCart();};
+    grid.appendChild(d);
+  });
+}
+function updateCart(){
+  let total=0; let lines=cart.map(id=>{const pr=products.find(x=>x.id===id); total+=pr.price; return `- ${pr.name} GH₵${pr.price}`;}).join("\n");
+  cartBtn.textContent=`Cart (${cart.length}) • Checkout on WhatsApp`;
+  cartBtn.href=`https://wa.me/${WA}?text=${encodeURIComponent("Hi SKYMEG - MillsEmporiumGhana! My order:\n"+lines+`\nTotal: GH₵${total}`)}`;
+}
+searchEl.oninput=render;
+renderFilters(); render(); updateCart();
+</script>
+</body>
+</html>
