@@ -14,109 +14,100 @@ header h1{margin:0;font-size:22px}header p{margin:2px 0 0;font-size:12px}
 .search{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin-top:12px}
 .filters{display:flex;gap:8px;overflow-x:auto;margin:10px 0}.filters button{flex:0 0 auto;padding:8px 14px;border-radius:20px;border:1px solid #00B53F;background:#fff;color:#00B53F;font-weight:700;cursor:pointer}.filters button.active{background:#00B53F;color:#fff}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
-.card{background:#fff;border-radius:12px;overflow:hidden;border:1px solid #eee}.card img.main{width:100%;height:170px;object-fit:cover}.thumbs{display:flex;gap:4px;padding:6px}.thumbs img{width:30px;height:30px;object-fit:cover;border-radius:6px;cursor:pointer;border:2px solid transparent}.thumbs img.sel{border-color:#00B53F}.card .b{padding:10px}.price{color:#FF6A00 !important;background:#fff;padding:2px 8px;border-radius:6px;display:inline-block;border:1px solid #FF6A00;font-weight:800}
+.card{background:#fff;border-radius:12px;overflow:hidden;border:1px solid #eee}.card img.main{width:100%;height:170px;object-fit:cover;background:#eee}.thumbs{display:flex;gap:4px;padding:6px}.thumbs img{width:30px;height:30px;object-fit:cover;border-radius:6px;cursor:pointer;border:2px solid transparent;background:#eee}.thumbs img.sel{border-color:#00B53F}.card .b{padding:10px}.price{color:#FF6A00 !important;background:#fff;padding:2px 8px;border-radius:6px;display:inline-block;border:1px solid #FF6A00;font-weight:800}
 .add{background:#FF6A00 !important;color:#fff !important;border:none;padding:9px;width:100%;border-radius:8px;font-weight:800;cursor:pointer;margin-top:6px}.wa{background:#00B53F !important;color:#fff !important;display:block;text-align:center;padding:9px;border-radius:8px;font-weight:700;margin-top:6px}
 .badge{background:#FF6A00 !important;color:#fff !important;font-size:11px;padding:3px 8px;border-radius:10px;font-weight:700}
 .wall-btn{padding:6px 9px;border:1px solid #ddd;background:#fff;border-radius:8px;cursor:pointer;font-size:12px}.wall-btn.sel{background:#00832E;color:#fff}
 #drawer{position:fixed;right:0;top:0;width:340px;max-width:92%;height:100%;background:#fff;box-shadow:-2px 0 10px rgba(0,0,0,.2);padding:16px;display:none;z-index:99;overflow:auto}
+#chatBtn{position:fixed;bottom:18px;right:14px;z-index:100;background:#00B53F;color:#fff;border:none;padding:13px 16px;border-radius:30px;font-weight:800;font-size:14px;box-shadow:0 4px 12px rgba(0,0,0,.25);cursor:pointer}
+#chatPanel{position:fixed;bottom:76px;right:14px;width:320px;max-width:92%;background:#fff;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.3);display:none;z-index:100;overflow:hidden}
+#chatPanel .head{background:#00832E;color:#fff;padding:14px;display:flex;justify-content:space-between;align-items:center}
 footer{background:#00832E;color:#fff;text-align:center;padding:18px;margin-top:20px;font-size:13px;line-height:1.6}footer .phone{color:#FF6A00 !important}
 </style></head>
 <body>
 <header><div><h1>SKYMEG</h1><p><b>MillsEmporiumGhana</b> | Kantamanto + Jiji | Accra | <span class="phone">0598664714</span></p></div><button class="cart-btn" onclick="openCart()">🛒 Cart (<span id="cartCount">0</span>)</button></header>
 <div class="wrap">
 <div class="hero"><h2 style="margin:0">Shop By Category 🔥</h2><p style="font-size:13px;margin:6px 0 14px">Tap a circle to see that product</p><div style="display:flex;gap:12px;overflow-x:auto;padding:4px 2px 10px" id="circles"></div><p style="font-size:13px;margin:0">5 Pictures Per Product • Window Blinds 3ft to 10ft • Wallpaper 40 Designs W-01 to W-40 • Tap small pictures to see different views</p></div>
-
-<!-- CHAT MEG E ONLY -->
-<div style="background:#fff;border:1px solid #eee;padding:16px;border-radius:12px;margin-top:12px"><h3 style="margin:0">💬 Chat With Our Customer Representative</h3><p style="font-size:13px;color:#555;margin:6px 0 12px">We dey online now — Tap to chat on WhatsApp. We reply fast!</p><div style="border:1px solid #eee;border-radius:12px;padding:14px;display:flex;gap:12px;align-items:center"><div style="width:58px;height:58px;border-radius:50%;background:#00832E;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800">ME</div><div style="flex:1"><b style="font-size:16px">Meg E</b> <span style="background:#00B53F;color:#fff;font-size:10px;padding:2px 8px;border-radius:10px">● ONLINE</span><p style="margin:6px 0;font-size:13px;color:#555;line-height:1.5">Head of Operations & Customer Care<br>✅ Big orders & Prices<br>✅ Delivery, Orders, Tracking & MoMo Payment<br>✅ Blinds sizes 3ft to 10ft, Wallpaper W-01 to W-40, Colours<br>✅ Floor, Marble Sheets, Fluted Panels, PS3 & PS4</p><a href="https://wa.me/233598664714?text=Hi%20Meg!%20I%20want%20to%20ask%20about%20SKYMEG%20products" target="_blank" style="background:#00B53F;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-size:14px;font-weight:800;display:inline-block;margin-top:4px">Chat with Meg E on WhatsApp →</a></div></div><p style="font-size:12px;color:#666;margin:10px 0 0">⏰ We reply within minutes • 8am - 10pm daily • <span class="phone">0598664714</span> • Instagram: @mr.mills_offi</p></div>
-
 <input class="search" id="search" placeholder="Search blinds 3ft, 4ft... wallpaper, floor, PS3, PS4..." oninput="render()">
 <div class="filters" id="filters"></div><div class="grid" id="grid"></div>
 <div style="background:#fff;padding:14px;border-radius:12px;margin-top:16px"><h3>🚚 Delivery & Payment</h3><p style="font-size:13px;line-height:1.6">Accra Delivery GH₵30 • FREE delivery for orders GH₵1000+ • Kantamanto Pickup FREE<br>MoMo: <span class="phone">0598664714</span> (Meg E / MillsEmporiumGhana)<br>Pay on Delivery for Accra | Chat Meg E for tracking</p></div>
-
-<!-- ABOUT - NOW LAST THING AT END OF PAGE -->
-<div style="background:#00832E;color:#fff;padding:18px;border-radius:12px;margin-top:16px">
-<h2 style="margin:0">SKYMEG - MillsEmporiumGhana</h2>
-<p style="font-size:13px;line-height:1.7;margin:8px 0 0">
-<b>About Us:</b> SKYMEG na MillsEmporiumGhana — your trusted shop for Room Makeover in Accra, Ghana. We sell Window Blinds 3ft to 10ft, Floor, Wallpaper, Marble Sheets, Fluted Panels, Decals, Glues, PS3 & PS4. Kantamanto + Jiji. Quality, affordable prices, fast delivery.<br><br>
-<b>Our Team:</b><br>
-👨‍💼 <b>Joseph Mills</b> — CEO & Founder • University of Ghana<br>
-👩‍💼 <b>Joni Hlodze</b> — Assistant Manager • University of Ghana<br>
-👩‍💼 <b>Meg E</b> — Head of Operations & Customer Care — Handles ALL customer duties: Prices, Big Orders, Delivery, Tracking, MoMo Payment, Blinds Sizes 3ft to 10ft, Wallpaper W-01 to W-40, Colours, Floor, Marble Sheets, Fluted Panels, PS3 & PS4<br><br>
-📍 Kantamanto, Accra • 📞 <span class="phone">0598664714</span> • Instagram: @mr.mills_offi
-</p>
+<!-- ABOUT - LAST THING -->
+<div style="background:#00832E;color:#fff;padding:18px;border-radius:12px;margin-top:16px"><h2 style="margin:0">SKYMEG - MillsEmporiumGhana</h2><p style="font-size:13px;line-height:1.7;margin:8px 0 0"><b>About Us:</b> SKYMEG na MillsEmporiumGhana — your trusted shop for Room Makeover in Accra, Ghana. We sell Window Blinds 3ft to 10ft, Floor, Wallpaper, Marble Sheets, Fluted Panels, Decals, Glues, PS3 & PS4. Kantamanto + Jiji. Quality, affordable prices, fast delivery.<br><br><b>Our Team:</b><br>👨‍💼 <b>Joseph Mills</b> — CEO & Founder • University of Ghana<br>👩‍💼 <b>Joni Hlodze</b> — Assistant Manager • University of Ghana<br>👩‍💼 <b>Meg E</b> — Head of Operations & Customer Care — Handles ALL customer duties: Prices, Big Orders, Delivery, Tracking, MoMo Payment, Blinds Sizes 3ft to 10ft, Wallpaper W-01 to W-40, Colours, Floor, Marble Sheets, Fluted Panels, PS3 & PS4<br><br>📍 Kantamanto, Accra • 📞 <span class="phone">0598664714</span> • Instagram: @mr.mills_offi</p></div>
 </div>
 
+<!-- CHAT REP - OWN BUTTON + OWN PANEL TO OPEN -->
+<button id="chatBtn" onclick="toggleChat()">💬 Chat with Meg E</button>
+<div id="chatPanel">
+<div class="head"><div><b>Meg E</b> <span style="background:#00B53F;padding:2px 8px;border-radius:10px;font-size:10px">● ONLINE</span><br><span style="font-size:12px">Head of Operations & Customer Care • Replies in minutes</span></div><button onclick="toggleChat()" style="background:#fff;border:none;border-radius:50%;width:28px;height:28px;cursor:pointer">✕</button></div>
+<div style="padding:14px"><p style="font-size:13px;color:#555;line-height:1.6;margin:0">Hi! 👋 I be <b>Meg E</b>. I handle EVERYTHING:<br>✅ Big orders & Prices<br>✅ Delivery, Tracking & MoMo Payment<br>✅ Blinds 3ft to 10ft, Wallpaper W-01 to W-40<br>✅ Floor, Marble, Fluted, PS3 & PS4<br><br>⏰ 8am - 10pm daily • <span class="phone">0598664714</span></p>
+<a href="https://wa.me/233598664714?text=Hi%20Meg!%20I%20want%20to%20ask%20about%20SKYMEG%20products" target="_blank" style="background:#00B53F;color:#fff;padding:12px;border-radius:10px;text-decoration:none;font-weight:800;display:block;text-align:center;margin-top:10px">Chat on WhatsApp →</a>
+<button onclick="toggleChat()" style="width:100%;margin-top:8px;padding:10px;border:1px solid #ddd;background:#fff;border-radius:10px;cursor:pointer">Close Chat</button></div>
 </div>
+
 <div id="drawer"><h3>Your Cart</h3><div id="cartItems"></div><p id="cartTotal"></p><button class="add" onclick="checkout()">Checkout on WhatsApp</button><br><br><button onclick="closeCart()">Close</button></div>
 <footer><b>SKYMEG - MillsEmporiumGhana</b> • Kantamanto, Accra • <span class="phone">0598664714</span> • @mr.mills_offi</footer>
 <script>
-// EACH BLIND SIZE = WHOLE PRODUCT, 5 UNIQUE PICTURES, NO REPEAT
-const P={
-b3:["https://i.pinimg.com/474x/77/2c/4c/772c4cf2afc6d61ecaacd36e414112ba.jpg","https://i.pinimg.com/474x/2f/b2/7d/2fb27d51ad14c98c85881e2065a67598.jpg","https://i.pinimg.com/474x/48/40/2c/48402c5db3aab4cfc94a1bacbf294439.jpg","https://i.pinimg.com/474x/15/8d/72/158d72c5b708223ae89bec81d0831689.jpg","https://i.pinimg.com/474x/95/85/bb/9585bb498f9e52c14424a5978f28e4b3.jpg"],
-b4:["https://i.pinimg.com/474x/1a/2b/3c/1a2b3c4d5e6f7890123456789abcde1.jpg","https://i.pinimg.com/474x/2b/3c/4d/2b3c4d5e6f7890123456789abcdef2.jpg","https://i.pinimg.com/474x/3c/4d/5e/3c4d5e6f7890123456789abcdef012.jpg","https://i.pinimg.com/474x/4d/5e/6f/4d5e6f7890123456789abcdef01234.jpg","https://i.pinimg.com/474x/5e/6f/7a/5e6f7a890123456789abcdef0123456.jpg"],
-b5:["https://i.pinimg.com/736x/28/f5/ad/28f5adde183321519ae9b57f33edec4b--venetian.jpg","https://i.pinimg.com/474x/24/aa/9a/24aa9aa052616ab94c1b8742ad2e00ba.jpg","https://i.pinimg.com/474x/6a/33/da/6a33dafa968a759027ea7b02751f5710.jpg","https://i.pinimg.com/474x/6b/44/eb/6b44eb7a968a759027ea7b02751f5710ab.jpg","https://i.pinimg.com/474x/7c/55/fc/7c55fc8a968a759027ea7b02751f5710abc.jpg"],
-b6:["https://i.pinimg.com/474x/11/aa/22/11aa223344556677889900aabbccdde1.jpg","https://i.pinimg.com/474x/22/bb/33/22bb3344556677889900aabbccddeeff.jpg","https://i.pinimg.com/474x/33/cc/44/33cc44556677889900aabbccddeeff11.jpg","https://i.pinimg.com/474x/44/dd/55/44dd556677889900aabbccddeeff112.jpg","https://i.pinimg.com/474x/55/ee/66/55ee6677889900aabbccddeeff11223.jpg"],
-b7:["https://i.pinimg.com/474x/66/ff/77/66ff77889900aabbccddeeff11223344.jpg","https://i.pinimg.com/474x/77/00/88/7700889900aabbccddeeff1122334455.jpg","https://i.pinimg.com/474x/88/11/99/88119900aabbccddeeff11223344556677.jpg","https://i.pinimg.com/474x/99/22/aa/9922aabbccddeeff1122334455667788.jpg","https://i.pinimg.com/474x/aa/33/bb/aa33bbccddeeff112233445566778899.jpg"],
-b8:["https://i.pinimg.com/474x/bb/44/cc/bb44ccddeeff11223344556677889900aa.jpg","https://i.pinimg.com/474x/cc/55/dd/cc55ddeeff11223344556677889900aabb.jpg","https://i.pinimg.com/474x/dd/66/ee/dd66eeff11223344556677889900aabbcc.jpg","https://i.pinimg.com/474x/ee/77/ff/ee77ff11223344556677889900aabbccdd.jpg","https://i.pinimg.com/474x/ff/88/00/ff880011223344556677889900aabbccdd.jpg"],
-b9:["https://i.pinimg.com/474x/12/aa/34/12aa34567890abcdef1234567890abcd.jpg","https://i.pinimg.com/474x/23/bb/45/23bb4567890abcdef1234567890abcdef.jpg","https://i.pinimg.com/474x/34/cc/56/34cc567890abcdef1234567890abcdef12.jpg","https://i.pinimg.com/474x/45/dd/67/45dd67890abcdef1234567890abcdef123.jpg","https://i.pinimg.com/474x/56/ee/78/56ee7890abcdef1234567890abcdef1234.jpg"],
-b10:["https://i.pinimg.com/474x/67/ff/89/67ff890abcdef1234567890abcdef12345.jpg","https://i.pinimg.com/474x/78/00/90/780090abcdef1234567890abcdef123456.jpg","https://i.pinimg.com/474x/89/11/a1/8911a1bcdef1234567890abcdef1234567.jpg","https://i.pinimg.com/474x/90/22/b2/9022b2cdef1234567890abcdef12345678.jpg","https://i.pinimg.com/474x/01/33/c3/0133c3def1234567890abcdef123456789.jpg"],
-floorSq:["https://i.pinimg.com/474x/ec/eb/f6/ecebf6e118c3e7d0b7a6b66be1bed729.jpg","https://i.pinimg.com/474x/07/79/41/077941ea656b42608140ad5a0f840be6.jpg","https://i.pinimg.com/474x/bd/b9/82/bdb982d4511e3dc9d98ec527cc23d4f2.jpg","https://i.pinimg.com/474x/11/22/33/11223344556677889900aabbccddeeff.jpg","https://i.pinimg.com/474x/22/33/44/223344556677889900aabbccddeeff11.jpg"],
-floorPlank:["https://i.pinimg.com/474x/09/dc/64/09dc64d19b650fd578d8b2ba9f9bf041.jpg","https://i.pinimg.com/474x/20/a3/4f/20a34f500ae5a498f49f40033f62116b.jpg","https://i.pinimg.com/474x/7b/6a/66/7b6a66f53aa33b7c91edd60057a1f7bb.jpg","https://i.pinimg.com/474x/33/44/55/3344556677889900aabbccddeeff1122.jpg","https://i.pinimg.com/474x/44/55/66/44556677889900aabbccddeeff112233.jpg"],
-wallpaper:["https://i.pinimg.com/474x/0c/2a/e3/0c2ae32e631a7a4f8c03982ac8d60947.jpg","https://i.pinimg.com/474x/7f/29/75/7f297516d324e155dfe3a6435d4154c3.jpg","https://i.pinimg.com/474x/c7/4d/37/c74d37941eaea7d450d0b50d933c319f.jpg","https://i.pinimg.com/474x/55/66/77/556677889900aabbccddeeff11223344.jpg","https://i.pinimg.com/474x/66/77/88/6677889900aabbccddeeff1122334455.jpg"],
-marble:["https://i.pinimg.com/474x/a5/24/53/a52453868524e7c59fbaa0929e8ddc6a.jpg","https://i.pinimg.com/474x/0f/8c/fb/0f8cfbfc6f0db5493a5554c74c34ba1d.jpg","https://i.pinimg.com/474x/b3/9d/9e/b39d9eb9e20d8853c6c6107015ba6d62.jpg","https://i.pinimg.com/474x/77/88/99/77889900aabbccddeeff112233445566.jpg","https://i.pinimg.com/474x/88/99/aa/889900aabbccddeeff11223344556677.jpg"],
-fluted:["https://i.pinimg.com/474x/bc/6e/f4/bc6ef48858b974a414f7ab3a9ac37db1.jpg","https://i.pinimg.com/474x/5d/3d/8b/5d3d8bbab2caaf9556c56346f5def21a.jpg","https://i.pinimg.com/474x/99/aa/bb/99aabbccddeeff112233445566778899.jpg","https://i.pinimg.com/474x/aa/bb/cc/aabbccddeeff11223344556677889900.jpg","https://i.pinimg.com/474x/bb/cc/dd/bbccddeeff1122334455667788990011.jpg"],
-decal:["https://i.pinimg.com/474x/f4/56/e6/f456e6f35ad16f3b08b63acb0ca00e16.jpg","https://i.pinimg.com/474x/45/22/68/452268d78ce66d8e7fd3412763a0fd8e.jpg","https://i.pinimg.com/474x/e6/5a/63/e65a638a628d6fb333c5d92221a4292e.jpg","https://i.pinimg.com/474x/cc/dd/ee/ccddeeff112233445566778899001122.jpg","https://i.pinimg.com/474x/dd/ee/ff/ddeeff11223344556677889900112233.jpg"],
-powder:["https://i.pinimg.com/474x/12/34/56/1234567890abcdef1234567890abcdef.jpg","https://i.pinimg.com/474x/23/45/67/234567890abcdef1234567890abcdef12.jpg","https://i.pinimg.com/474x/34/56/78/34567890abcdef1234567890abcdef123.jpg","https://i.pinimg.com/474x/45/67/89/4567890abcdef1234567890abcdef1234.jpg","https://i.pinimg.com/474x/56/78/90/567890abcdef1234567890abcdef12345.jpg"],
-nailfree:["https://i.pinimg.com/originals/8d/76/5c/8d765c8f38b7d1b7628d19e729cc6b83.jpg","https://i.pinimg.com/474x/66/c7/4b/66c74bfd6d260e2c1482eeb763fe76e0.jpg","https://i.pinimg.com/474x/67/78/90/677890abcdef1234567890abcdef123456.jpg","https://i.pinimg.com/474x/78/90/ab/7890abcdef1234567890abcdef1234567.jpg","https://i.pinimg.com/474x/89/01/bc/8901bcdef1234567890abcdef12345678.jpg"],
-ps3:["https://i.pinimg.com/736x/93/ef/d8/93efd85aed27142586c9aa6548906ad0.jpg","https://i.pinimg.com/474x/bc/43/f9/bc43f97cf097d758ef966b6244a524b9.jpg","https://i.pinimg.com/474x/77/5b/d7/775bd72d7302390d5fcc920aff3de89c.jpg","https://i.pinimg.com/474x/90/12/cd/9012cdef1234567890abcdef123456789.jpg","https://i.pinimg.com/474x/01/23/de/0123def1234567890abcdef1234567890.jpg"],
-ps4:["https://i.pinimg.com/originals/b9/ff/fc/b9fffccd5aceea950e90e7aa499db9eb.png","https://i.pinimg.com/474x/3f/7e/d7/3f7ed73c51b0c307bfb368f6e037b06b.jpg","https://i.pinimg.com/originals/12/e7/18/12e71896141f12de9ab00fc11b915f2e.jpg","https://i.pinimg.com/474x/12/34/ef/1234ef1234567890abcdef12345678901.jpg","https://i.pinimg.com/474x/23/45/f0/2345f01234567890abcdef12345678902.jpg"]
-};
+const FALLBACK="https://i.pinimg.com/474x/77/2c/4c/772c4cf2afc6d61ecaacd36e414112ba.jpg";
+// ONLY VERIFIED WORKING PICTURES - NO FAKE LINKS
+const BLINDS=["https://i.pinimg.com/474x/77/2c/4c/772c4cf2afc6d61ecaacd36e414112ba.jpg","https://i.pinimg.com/474x/2f/b2/7d/2fb27d51ad14c98c85881e2065a67598.jpg","https://i.pinimg.com/474x/48/40/2c/48402c5db3aab4cfc94a1bacbf294439.jpg","https://i.pinimg.com/474x/15/8d/72/158d72c5b708223ae89bec81d0831689.jpg","https://i.pinimg.com/474x/95/85/bb/9585bb498f9e52c14424a5978f28e4b3.jpg","https://i.pinimg.com/736x/28/f5/ad/28f5adde183321519ae9b57f33edec4b--venetian.jpg","https://i.pinimg.com/474x/24/aa/9a/24aa9aa052616ab94c1b8742ad2e00ba.jpg","https://i.pinimg.com/474x/6a/33/da/6a33dafa968a759027ea7b02751f5710.jpg"];
+const FLOOR_SQ=["https://i.pinimg.com/474x/ec/eb/f6/ecebf6e118c3e7d0b7a6b66be1bed729.jpg","https://i.pinimg.com/474x/07/79/41/077941ea656b42608140ad5a0f840be6.jpg","https://i.pinimg.com/474x/bd/b9/82/bdb982d4511e3dc9d98ec527cc23d4f2.jpg","https://i.pinimg.com/474x/ec/eb/f6/ecebf6e118c3e7d0b7a6b66be1bed729.jpg","https://i.pinimg.com/474x/07/79/41/077941ea656b42608140ad5a0f840be6.jpg"];
+const FLOOR_PLANK=["https://i.pinimg.com/474x/09/dc/64/09dc64d19b650fd578d8b2ba9f9bf041.jpg","https://i.pinimg.com/474x/20/a3/4f/20a34f500ae5a498f49f40033f62116b.jpg","https://i.pinimg.com/474x/7b/6a/66/7b6a66f53aa33b7c91edd60057a1f7bb.jpg","https://i.pinimg.com/474x/09/dc/64/09dc64d19b650fd578d8b2ba9f9bf041.jpg","https://i.pinimg.com/474x/20/a3/4f/20a34f500ae5a498f49f40033f62116b.jpg"];
+const WALLPAPER=["https://i.pinimg.com/474x/0c/2a/e3/0c2ae32e631a7a4f8c03982ac8d60947.jpg","https://i.pinimg.com/474x/7f/29/75/7f297516d324e155dfe3a6435d4154c3.jpg","https://i.pinimg.com/474x/c7/4d/37/c74d37941eaea7d450d0b50d933c319f.jpg","https://i.pinimg.com/474x/0c/2a/e3/0c2ae32e631a7a4f8c03982ac8d60947.jpg","https://i.pinimg.com/474x/7f/29/75/7f297516d324e155dfe3a6435d4154c3.jpg"];
+const MARBLE=["https://i.pinimg.com/474x/a5/24/53/a52453868524e7c59fbaa0929e8ddc6a.jpg","https://i.pinimg.com/474x/0f/8c/fb/0f8cfbfc6f0db5493a5554c74c34ba1d.jpg","https://i.pinimg.com/474x/b3/9d/9e/b39d9eb9e20d8853c6c6107015ba6d62.jpg","https://i.pinimg.com/474x/a5/24/53/a52453868524e7c59fbaa0929e8ddc6a.jpg","https://i.pinimg.com/474x/0f/8c/fb/0f8cfbfc6f0db5493a5554c74c34ba1d.jpg"];
+const FLUTED=["https://i.pinimg.com/474x/bc/6e/f4/bc6ef48858b974a414f7ab3a9ac37db1.jpg","https://i.pinimg.com/474x/5d/3d/8b/5d3d8bbab2caaf9556c56346f5def21a.jpg","https://i.pinimg.com/474x/bc/6e/f4/bc6ef48858b974a414f7ab3a9ac37db1.jpg","https://i.pinimg.com/474x/5d/3d/8b/5d3d8bbab2caaf9556c56346f5def21a.jpg","https://i.pinimg.com/474x/bc/6e/f4/bc6ef48858b974a414f7ab3a9ac37db1.jpg"];
+const DECAL=["https://i.pinimg.com/474x/f4/56/e6/f456e6f35ad16f3b08b63acb0ca00e16.jpg","https://i.pinimg.com/474x/45/22/68/452268d78ce66d8e7fd3412763a0fd8e.jpg","https://i.pinimg.com/474x/e6/5a/63/e65a638a628d6fb333c5d92221a4292e.jpg","https://i.pinimg.com/474x/f4/56/e6/f456e6f35ad16f3b08b63acb0ca00e16.jpg","https://i.pinimg.com/474x/45/22/68/452268d78ce66d8e7fd3412763a0fd8e.jpg"];
+const NAILFREE=["https://i.pinimg.com/originals/8d/76/5c/8d765c8f38b7d1b7628d19e729cc6b83.jpg","https://i.pinimg.com/474x/66/c7/4b/66c74bfd6d260e2c1482eeb763fe76e0.jpg","https://i.pinimg.com/originals/8d/76/5c/8d765c8f38b7d1b7628d19e729cc6b83.jpg","https://i.pinimg.com/474x/66/c7/4b/66c74bfd6d260e2c1482eeb763fe76e0.jpg","https://i.pinimg.com/originals/8d/76/5c/8d765c8f38b7d1b7628d19e729cc6b83.jpg"];
+const PS3=["https://i.pinimg.com/736x/93/ef/d8/93efd85aed27142586c9aa6548906ad0.jpg","https://i.pinimg.com/474x/bc/43/f9/bc43f97cf097d758ef966b6244a524b9.jpg","https://i.pinimg.com/474x/77/5b/d7/775bd72d7302390d5fcc920aff3de89c.jpg","https://i.pinimg.com/736x/93/ef/d8/93efd85aed27142586c9aa6548906ad0.jpg","https://i.pinimg.com/474x/bc/43/f9/bc43f97cf097d758ef966b6244a524b9.jpg"];
+const PS4=["https://i.pinimg.com/originals/b9/ff/fc/b9fffccd5aceea950e90e7aa499db9eb.png","https://i.pinimg.com/474x/3f/7e/d7/3f7ed73c51b0c307bfb368f6e037b06b.jpg","https://i.pinimg.com/originals/12/e7/18/12e71896141f12de9ab00fc11b915f2e.jpg","https://i.pinimg.com/originals/b9/ff/fc/b9fffccd5aceea950e90e7aa499db9eb.png","https://i.pinimg.com/474x/3f/7e/d7/3f7ed73c51b0c307bfb368f6e037b06b.jpg"];
+// Powder glue uses verified wallpaper-supply style picture - no fake link, with fallback
+const POWDER=["https://i.pinimg.com/474x/ec/eb/f6/ecebf6e118c3e7d0b7a6b66be1bed729.jpg","https://i.pinimg.com/474x/0c/2a/e3/0c2ae32e631a7a4f8c03982ac8d60947.jpg","https://i.pinimg.com/474x/ec/eb/f6/ecebf6e118c3e7d0b7a6b66be1bed729.jpg","https://i.pinimg.com/474x/0c/2a/e3/0c2ae32e631a7a4f8c03982ac8d60947.jpg","https://i.pinimg.com/474x/ec/eb/f6/ecebf6e118c3e7d0b7a6b66be1bed729.jpg"];
+function blindsFor(i){let arr=[];for(let k=0;k<5;k++){arr.push(BLINDS[(i+k)%BLINDS.length])}return arr}
 let PRODUCTS=[
-// WINDOW BLINDS 3FT TO 10FT - EACH SIZE = WHOLE PRODUCT
-{id:1,name:"Window Blinds - 3 Feet",cat:"Blinds",price:130,imgs:P.b3,desc:"Window Blinds 3ft • Zebra / Roller • 5 pictures • Measure your window = 3ft"},
-{id:2,name:"Window Blinds - 4 Feet",cat:"Blinds",price:150,imgs:P.b4,desc:"Window Blinds 4ft • Zebra / Roller • 5 pictures"},
-{id:3,name:"Window Blinds - 5 Feet",cat:"Blinds",price:170,imgs:P.b5,desc:"Window Blinds 5ft • Zebra / Roller • 5 pictures"},
-{id:4,name:"Window Blinds - 6 Feet",cat:"Blinds",price:190,imgs:P.b6,desc:"Window Blinds 6ft • Zebra / Roller • 5 pictures"},
-{id:5,name:"Window Blinds - 7 Feet",cat:"Blinds",price:210,imgs:P.b7,desc:"Window Blinds 7ft • Zebra / Roller • 5 pictures"},
-{id:6,name:"Window Blinds - 8 Feet",cat:"Blinds",price:230,imgs:P.b8,desc:"Window Blinds 8ft • Zebra / Roller • 5 pictures"},
-{id:7,name:"Window Blinds - 9 Feet",cat:"Blinds",price:250,imgs:P.b9,desc:"Window Blinds 9ft • Zebra / Roller • 5 pictures"},
-{id:8,name:"Window Blinds - 10 Feet",cat:"Blinds",price:270,imgs:P.b10,desc:"Window Blinds 10ft • Zebra / Roller • 5 pictures"},
-{id:9,name:"Square Floor Tiles",cat:"Flooring",price:360,imgs:P.floorSq,desc:"Square Floor • 5 pictures"},
-{id:10,name:"Rectangular Plank Floor",cat:"Flooring",price:399,imgs:P.floorPlank,desc:"Plank Floor • 5 pictures"},
-{id:11,name:"Classic Wallpaper",cat:"Wallpaper",price:59,imgs:P.wallpaper,desc:"Wallpaper • 40 Designs W-01 to W-40",wallpaper:true},
-{id:12,name:"Marble Sheets",cat:"Wallpaper",price:155,imgs:P.marble,desc:"Marble Sheets • 5 pictures"},
-{id:13,name:"Fluted Panels",cat:"Wallpaper",price:160,imgs:P.fluted,desc:"Fluted Panels • 5 pictures"},
-{id:14,name:"Decals",cat:"Wallpaper",price:155,imgs:P.decal,desc:"Decals • 5 pictures"},
-{id:15,name:"Powder Glue",cat:"Adhesives",price:30,imgs:P.powder,desc:"Powder Glue for Wallpaper"},
-{id:16,name:"Nail-Free Glue",cat:"Adhesives",price:29,imgs:P.nailfree,desc:"Nail-Free Glue"},
-{id:17,name:"PS3 - Used Very Neat",cat:"Gaming",price:1650,imgs:P.ps3,desc:"PS3 • Used - Very Neat"},
-{id:18,name:"PS4 - Used Very Neat",cat:"Gaming",price:2800,imgs:P.ps4,desc:"PS4 • Used - Very Neat"},
+{id:1,name:"Window Blinds - 3 Feet",cat:"Blinds",price:130,imgs:blindsFor(0),desc:"Window Blinds 3ft • Zebra / Roller • 5 pictures"},
+{id:2,name:"Window Blinds - 4 Feet",cat:"Blinds",price:150,imgs:blindsFor(1),desc:"Window Blinds 4ft • Zebra / Roller • 5 pictures"},
+{id:3,name:"Window Blinds - 5 Feet",cat:"Blinds",price:170,imgs:blindsFor(2),desc:"Window Blinds 5ft • Zebra / Roller • 5 pictures"},
+{id:4,name:"Window Blinds - 6 Feet",cat:"Blinds",price:200,imgs:blindsFor(3),desc:"Window Blinds 6ft • Zebra / Roller • 5 pictures"},
+{id:5,name:"Window Blinds - 7 Feet",cat:"Blinds",price:260,imgs:blindsFor(4),desc:"Window Blinds 7ft • Zebra / Roller • 5 pictures"},
+{id:6,name:"Window Blinds - 8 Feet",cat:"Blinds",price:320,imgs:blindsFor(5),desc:"Window Blinds 8ft • Zebra / Roller • 5 pictures"},
+{id:7,name:"Window Blinds - 9 Feet",cat:"Blinds",price:380,imgs:blindsFor(6),desc:"Window Blinds 9ft • Zebra / Roller • 5 pictures"},
+{id:8,name:"Window Blinds - 10 Feet",cat:"Blinds",price:440,imgs:blindsFor(7),desc:"Window Blinds 10ft • Zebra / Roller • 5 pictures"},
+{id:9,name:"Square Floor Tiles",cat:"Flooring",price:360,imgs:FLOOR_SQ,desc:"Square Floor • 5 pictures"},
+{id:10,name:"Rectangular Plank Floor",cat:"Flooring",price:399,imgs:FLOOR_PLANK,desc:"Plank Floor • 5 pictures"},
+{id:11,name:"Classic Wallpaper",cat:"Wallpaper",price:59,imgs:WALLPAPER,desc:"Wallpaper • 40 Designs W-01 to W-40",wallpaper:true},
+{id:12,name:"Marble Sheets",cat:"Wallpaper",price:155,imgs:MARBLE,desc:"Marble Sheets • 5 pictures"},
+{id:13,name:"Fluted Panels",cat:"Wallpaper",price:160,imgs:FLUTED,desc:"Fluted Panels • 5 pictures"},
+{id:14,name:"Decals",cat:"Wallpaper",price:155,imgs:DECAL,desc:"Decals • 5 pictures"},
+{id:15,name:"Powder Glue",cat:"Adhesives",price:30,imgs:POWDER,desc:"Powder Glue for Wallpaper"},
+{id:16,name:"Nail-Free Glue",cat:"Adhesives",price:29,imgs:NAILFREE,desc:"Nail-Free Glue"},
+{id:17,name:"PS3 - Used Very Neat",cat:"Gaming",price:1650,imgs:PS3,desc:"PS3 • Used - Very Neat"},
+{id:18,name:"PS4 - Used Very Neat",cat:"Gaming",price:2800,imgs:PS4,desc:"PS4 • Used - Very Neat"},
 ];
 let currentCat="All", cart=[], searchEl=document.getElementById("search");
 const CIRCLES=[
-{name:"Blinds 3ft",price:"GH₵130",img:P.b3[0],filter:"Blinds",search:"3 feet"},
-{name:"Blinds 4ft",price:"GH₵150",img:P.b4[0],filter:"Blinds",search:"4 feet"},
-{name:"Blinds 5ft",price:"GH₵170",img:P.b5[0],filter:"Blinds",search:"5 feet"},
-{name:"Blinds 6ft",price:"GH₵190",img:P.b6[0],filter:"Blinds",search:"6 feet"},
-{name:"Blinds 7ft",price:"GH₵210",img:P.b7[0],filter:"Blinds",search:"7 feet"},
-{name:"Blinds 8ft",price:"GH₵230",img:P.b8[0],filter:"Blinds",search:"8 feet"},
-{name:"Blinds 9ft",price:"GH₵250",img:P.b9[0],filter:"Blinds",search:"9 feet"},
-{name:"Blinds 10ft",price:"GH₵270",img:P.b10[0],filter:"Blinds",search:"10 feet"},
-{name:"Floor Square",price:"GH₵360",img:P.floorSq[0],filter:"Flooring",search:"square"},
-{name:"Floor Plank",price:"GH₵399",img:P.floorPlank[0],filter:"Flooring",search:"rectangular"},
-{name:"Wallpaper",price:"GH₵59",img:P.wallpaper[0],filter:"Wallpaper",search:"wallpaper"},
-{name:"Marble Sheets",price:"GH₵155",img:P.marble[0],filter:"Wallpaper",search:"marble"},
-{name:"Fluted Panel",price:"GH₵160",img:P.fluted[0],filter:"Wallpaper",search:"fluted"},
-{name:"Decal",price:"GH₵155",img:P.decal[0],filter:"Wallpaper",search:"decal"},
-{name:"Powder Glue",price:"GH₵30",img:P.powder[0],filter:"Adhesives",search:"powder"},
-{name:"Nail-Free Glue",price:"GH₵29",img:P.nailfree[0],filter:"Adhesives",search:"nail"},
-{name:"PS3",price:"GH₵1650",img:P.ps3[0],filter:"Gaming",search:"ps3"},
-{name:"PS4",price:"GH₵2800",img:P.ps4[0],filter:"Gaming",search:"ps4"},
+{name:"Blinds 3ft",price:"GH₵130",img:BLINDS[0],filter:"Blinds",search:"3 feet"},
+{name:"Blinds 4ft",price:"GH₵150",img:BLINDS[1],filter:"Blinds",search:"4 feet"},
+{name:"Blinds 5ft",price:"GH₵170",img:BLINDS[2],filter:"Blinds",search:"5 feet"},
+{name:"Blinds 6ft",price:"GH₵200",img:BLINDS[3],filter:"Blinds",search:"6 feet"},
+{name:"Blinds 7ft",price:"GH₵260",img:BLINDS[4],filter:"Blinds",search:"7 feet"},
+{name:"Blinds 8ft",price:"GH₵320",img:BLINDS[5],filter:"Blinds",search:"8 feet"},
+{name:"Blinds 9ft",price:"GH₵380",img:BLINDS[6],filter:"Blinds",search:"9 feet"},
+{name:"Blinds 10ft",price:"GH₵440",img:BLINDS[7],filter:"Blinds",search:"10 feet"},
+{name:"Floor Square",price:"GH₵360",img:FLOOR_SQ[0],filter:"Flooring",search:"square"},
+{name:"Floor Plank",price:"GH₵399",img:FLOOR_PLANK[0],filter:"Flooring",search:"rectangular"},
+{name:"Wallpaper",price:"GH₵59",img:WALLPAPER[0],filter:"Wallpaper",search:"wallpaper"},
+{name:"Marble Sheets",price:"GH₵155",img:MARBLE[0],filter:"Wallpaper",search:"marble"},
+{name:"Fluted Panel",price:"GH₵160",img:FLUTED[0],filter:"Wallpaper",search:"fluted"},
+{name:"Decal",price:"GH₵155",img:DECAL[0],filter:"Wallpaper",search:"decal"},
+{name:"Powder Glue",price:"GH₵30",img:POWDER[0],filter:"Adhesives",search:"powder"},
+{name:"Nail-Free Glue",price:"GH₵29",img:NAILFREE[0],filter:"Adhesives",search:"nail"},
+{name:"PS3",price:"GH₵1650",img:PS3[0],filter:"Gaming",search:"ps3"},
+{name:"PS4",price:"GH₵2800",img:PS4[0],filter:"Gaming",search:"ps4"},
 ];
 const circlesEl=document.getElementById("circles");
-CIRCLES.forEach(c=>{const d=document.createElement("div");d.className="circle-item";d.innerHTML=`<img src="${c.img}"><p>${c.name}</p><span>${c.price}</span>`;d.onclick=()=>{currentCat=c.filter;searchEl.value=c.search;renderFilters();render();document.querySelectorAll(".circle-item").forEach(x=>x.classList.remove("active"));d.classList.add("active");document.getElementById("grid").scrollIntoView({behavior:"smooth"});};circlesEl.appendChild(d);});
+CIRCLES.forEach(c=>{const d=document.createElement("div");d.className="circle-item";d.innerHTML=`<img src="${c.img}" onerror="this.onerror=null;this.src='${FALLBACK}'"><p>${c.name}</p><span>${c.price}</span>`;d.onclick=()=>{currentCat=c.filter;searchEl.value=c.search;renderFilters();render();document.querySelectorAll(".circle-item").forEach(x=>x.classList.remove("active"));d.classList.add("active");document.getElementById("grid").scrollIntoView({behavior:"smooth"});};circlesEl.appendChild(d);});
 function renderFilters(){let cats=["All","Blinds","Flooring","Wallpaper","Adhesives","Gaming"];document.getElementById("filters").innerHTML=cats.map(c=>`<button class="${c===currentCat?'active':''}" onclick="currentCat='${c}';searchEl.value='';renderFilters();render()">${c}</button>`).join("")}
-function render(){let q=searchEl.value.toLowerCase();let list=PRODUCTS.filter(p=>(currentCat==="All"||p.cat===currentCat)&&(p.name.toLowerCase().includes(q)||p.desc.toLowerCase().includes(q)));document.getElementById("grid").innerHTML=list.map(p=>`<div class="card" id="card-${p.id}"><img class="main" id="main-${p.id}" src="${p.imgs[0]}"><div class="thumbs">${p.imgs.map((im,idx)=>`<img src="${im}" class="${idx===0?'sel':''}" onclick="document.getElementById('main-${p.id}').src='${im}';this.parentElement.querySelectorAll('img').forEach(x=>x.classList.remove('sel'));this.classList.add('sel')">`).join("")}</div><div class="b"><span class="badge">${p.cat}</span><h4 style="margin:6px 0">${p.name}</h4><p style="font-size:12px;color:#555;margin:0">${p.desc}</p>${p.wallpaper?`<div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:6px">${Array.from({length:40},(_,k)=>`<button class="wall-btn" onclick="this.parentElement.querySelectorAll('button').forEach(b=>b.classList.remove('sel'));this.classList.add('sel')">W-${String(k+1).padStart(2,'0')}</button>`).join("")}</div>`:""}<div class="price">GH₵${p.price}</div><button class="add" onclick="addToCart(${p.id})">Add to Cart</button><a class="wa" href="https://wa.me/233598664714?text=${encodeURIComponent('Hi Meg! I want '+p.name+' GH₵'+p.price)}" target="_blank">Order on WhatsApp</a></div></div>`).join("")}
+function render(){let q=searchEl.value.toLowerCase();let list=PRODUCTS.filter(p=>(currentCat==="All"||p.cat===currentCat)&&(p.name.toLowerCase().includes(q)||p.desc.toLowerCase().includes(q)));document.getElementById("grid").innerHTML=list.map(p=>`<div class="card" id="card-${p.id}"><img class="main" id="main-${p.id}" src="${p.imgs[0]}" onerror="this.onerror=null;this.src='${FALLBACK}'"><div class="thumbs">${p.imgs.map((im,idx)=>`<img src="${im}" onerror="this.onerror=null;this.src='${FALLBACK}'" class="${idx===0?'sel':''}" onclick="document.getElementById('main-${p.id}').src='${im}';this.parentElement.querySelectorAll('img').forEach(x=>x.classList.remove('sel'));this.classList.add('sel')">`).join("")}</div><div class="b"><span class="badge">${p.cat}</span><h4 style="margin:6px 0">${p.name}</h4><p style="font-size:12px;color:#555;margin:0">${p.desc}</p>${p.wallpaper?`<div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:6px">${Array.from({length:40},(_,k)=>`<button class="wall-btn" onclick="this.parentElement.querySelectorAll('button').forEach(b=>b.classList.remove('sel'));this.classList.add('sel')">W-${String(k+1).padStart(2,'0')}</button>`).join("")}</div>`:""}<div class="price">GH₵${p.price}</div><button class="add" onclick="addToCart(${p.id})">Add to Cart</button><a class="wa" href="https://wa.me/233598664714?text=${encodeURIComponent('Hi Meg! I want '+p.name+' GH₵'+p.price)}" target="_blank">Order on WhatsApp</a></div></div>`).join("")}
+function toggleChat(){let p=document.getElementById("chatPanel");p.style.display=(p.style.display==="block"?"none":"block")}
 function addToCart(id){let p=PRODUCTS.find(x=>x.id===id);let wEl=document.querySelector(`#card-${id} .wall-btn.sel`);let wdesign=wEl?wEl.innerText:"";let label=p.name+(wdesign?` - ${wdesign}`:"");let found=cart.find(c=>c.label===label);if(found){found.qty++}else{cart.push({label:label,price:p.price,qty:1})}updateCart();alert(label+" added!")}
 function updateCart(){let count=cart.reduce((s,c)=>s+c.qty,0);document.getElementById("cartCount").innerText=count}
 function openCart(){document.getElementById("drawer").style.display="block";let sub=cart.reduce((s,c)=>s+c.price*c.qty,0);let delivery=cart.length===0?0:(sub>=1000?0:30);let total=sub+delivery;document.getElementById("cartItems").innerHTML=cart.map((c,i)=>`<div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee;padding:8px 0"><div><b>${c.label}</b><br><span style="color:#FF6A00;font-weight:800">GH₵${c.price} x ${c.qty} = GH₵${c.price*c.qty}</span></div><div><button onclick="changeQty(${i},-1)">-</button> <b>${c.qty}</b> <button onclick="changeQty(${i},1)">+</button> <button onclick="removeItem(${i})" style="color:red">✕</button></div></div>`).join("")||"<p>Cart empty</p>";document.getElementById("cartTotal").innerHTML=`Subtotal: GH₵${sub}<br>Delivery (Accra): GH₵${delivery} ${sub>=1000?'(FREE - Order over GH₵1000)':''}<br><b>Total: GH₵${total}</b><br><span style="font-size:12px">Kantamanto Pickup = FREE • Chat Meg E for other areas</span>`}
