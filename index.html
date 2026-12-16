@@ -19,8 +19,8 @@ header h1{margin:0;font-size:22px;letter-spacing:1px}header p{margin:2px 0 0;fon
 .badge{background:#FF6A00 !important;color:#fff !important;font-size:11px;padding:3px 8px;border-radius:10px;font-weight:700}
 .wall-btn{padding:6px 9px;border:1px solid #ddd;background:#fff;border-radius:8px;cursor:pointer;font-size:12px}.wall-btn.sel{background:#00832E;color:#fff}
 select{width:100%;padding:8px;border-radius:8px;border:1px solid #ddd;margin-top:6px}
-#drawer{position:fixed;right:0;top:0;width:320px;max-width:92%;height:100%;background:#fff;box-shadow:-2px 0 10px rgba(0,0,0,.2);padding:16px;display:none;z-index:99;overflow:auto}
-footer{background:#00832E;color:#fff;text-align:center;padding:18px;margin-top:20px;font-size:13px}footer .phone{color:#FF6A00 !important}
+#drawer{position:fixed;right:0;top:0;width:340px;max-width:92%;height:100%;background:#fff;box-shadow:-2px 0 10px rgba(0,0,0,.2);padding:16px;display:none;z-index:99;overflow:auto}
+footer{background:#00832E;color:#fff;text-align:center;padding:18px;margin-top:20px;font-size:13px;line-height:1.6}footer .phone{color:#FF6A00 !important}
 </style></head>
 <body>
 <header><div><h1>SKYMEG</h1><p><b>MillsEmporiumGhana</b> | Kantamanto + Jiji | Accra | <span class="phone">0598664714</span></p></div><button class="cart-btn" onclick="openCart()">🛒 Cart (<span id="cartCount">0</span>)</button></header>
@@ -29,8 +29,21 @@ footer{background:#00832E;color:#fff;text-align:center;padding:18px;margin-top:2
 <!-- CIRCLES -->
 <div class="hero"><h2 style="margin:0">Shop By Category 🔥</h2><p style="font-size:13px;margin:6px 0 14px">Tap a circle to see that product</p><div style="display:flex;gap:12px;overflow-x:auto;padding:4px 2px 10px" id="circles"></div><p style="font-size:13px;margin:0">5 Pictures Per Product • Wallpaper 40 Designs W-01 to W-40 • Tap small pictures to see different views</p></div>
 
-<!-- CHAT MEG E ONLY -->
-<div style="background:#fff;border:1px solid #eee;padding:16px;border-radius:12px;margin-top:16px">
+<!-- ABOUT - NAME AND DESCRIPTION GIVEN BY YOU -->
+<div style="background:#00832E;color:#fff;padding:18px;border-radius:12px;margin-top:12px">
+<h2 style="margin:0">SKYMEG - MillsEmporiumGhana</h2>
+<p style="font-size:13px;line-height:1.7;margin:8px 0 0">
+<b>About Us:</b> SKYMEG na MillsEmporiumGhana — your trusted shop for Room Makeover in Accra, Ghana. We sell Blinds, Floor, Wallpaper, Marble Sheets, Fluted Panels, Decals, Glues, PS3 & PS4. Kantamanto + Jiji. Quality, affordable prices, fast delivery.<br><br>
+<b>Our Team:</b><br>
+👨‍💼 <b>Joseph Mills</b> — CEO & Founder • University of Ghana<br>
+👩‍💼 <b>Joni Hlodze</b> — Assistant Manager • University of Ghana<br>
+👩‍💼 <b>Meg E</b> — Head of Operations & Customer Care — Handles ALL customer duties: Prices, Big Orders, Delivery, Tracking, MoMo Payment, Blinds Sizes, Wallpaper W-01 to W-40, Colours, Floor, Marble Sheets, Fluted Panels, PS3 & PS4<br><br>
+📍 Kantamanto, Accra • 📞 <span class="phone">0598664714</span> • Instagram: @mr.mills_offi
+</p>
+</div>
+
+<!-- CHAT MEG E ONLY - ALL DUTIES -->
+<div style="background:#fff;border:1px solid #eee;padding:16px;border-radius:12px;margin-top:12px">
 <h3 style="margin:0">💬 Chat With Our Customer Representative</h3><p style="font-size:13px;color:#555;margin:6px 0 12px">We dey online now — Tap to chat on WhatsApp. We reply fast!</p>
 <div style="border:1px solid #eee;border-radius:12px;padding:14px;display:flex;gap:12px;align-items:center"><div style="width:58px;height:58px;border-radius:50%;background:#00832E;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;flex-shrink:0">ME</div>
 <div style="flex:1"><b style="font-size:16px">Meg E</b> <span style="background:#00B53F;color:#fff;font-size:10px;padding:2px 8px;border-radius:10px">● ONLINE</span><p style="margin:6px 0;font-size:13px;color:#555;line-height:1.5">Head of Operations & Customer Care<br>✅ Big orders & Prices<br>✅ Delivery, Orders, Tracking & MoMo Payment<br>✅ Blinds sizes, Wallpaper W-01 to W-40, Colours<br>✅ Floor, Marble Sheets, Fluted Panels, PS3 & PS4</p>
@@ -41,18 +54,18 @@ footer{background:#00832E;color:#fff;text-align:center;padding:18px;margin-top:2
 <div class="filters" id="filters"></div>
 <div class="grid" id="grid"></div>
 
-<div style="background:#fff;padding:14px;border-radius:12px;margin-top:16px"><h3>🚚 Delivery & Payment</h3><p style="font-size:13px;line-height:1.6">Accra Delivery Available • Kantamanto Pickup<br>MoMo: <span class="phone">0598664714</span> (Meg E / MillsEmporiumGhana)<br>Pay on Delivery for Accra | Chat Meg E for tracking</p></div>
+<div style="background:#fff;padding:14px;border-radius:12px;margin-top:16px"><h3>🚚 Delivery & Payment</h3><p style="font-size:13px;line-height:1.6">Accra Delivery GH₵30 • FREE delivery for orders GH₵1000+ • Kantamanto Pickup FREE<br>MoMo: <span class="phone">0598664714</span> (Meg E / MillsEmporiumGhana)<br>Pay on Delivery for Accra | Chat Meg E for tracking</p></div>
 </div>
 
 <div id="drawer"><h3>Your Cart</h3><div id="cartItems"></div><p id="cartTotal"></p><button class="add" onclick="checkout()">Checkout on WhatsApp</button><br><br><button onclick="closeCart()">Close</button></div>
-<footer>SKYMEG - MillsEmporiumGhana<br>Kantamanto, Accra • <span class="phone">0598664714</span> • Instagram: @mr.mills_offi<br>Blinds • Floor • Wallpaper • Marble Sheets • PS3 • PS4</footer>
+<footer><b>SKYMEG - MillsEmporiumGhana</b><br>Joseph Mills - CEO & Founder | Joni Hlodze - Assistant Manager | Meg E - Head of Operations & Customer Care<br>Kantamanto, Accra • <span class="phone">0598664714</span> • Instagram: @mr.mills_offi<br>Blinds • Floor • Wallpaper • Marble Sheets • PS3 • PS4</footer>
 
 <script>
 const IMGS={blinds:["https://www.bringnox.com/cdn/shop/files/7_2.webp?v=1753337101","https://i.pinimg.com/474x/8c/3f/76/8c3f768a6d12e06b17085138c8f97855.jpg","https://i.pinimg.com/474x/27/c5/9c/27c59cfb3e8efdac4fa4c6f7f6728b5c.jpg","https://i.pinimg.com/474x/f6/e9/96/f6e996abacaa09aed8a1716931ca1184.jpg","https://i.pinimg.com/736x/9a/91/69/9a9169b9124c3cd202ea1975cb1c3dfb.jpg"],floor:["https://i.pinimg.com/474x/27/c5/9c/27c59cfb3e8efdac4fa4c6f7f6728b5c.jpg","https://i.pinimg.com/474x/f6/e9/96/f6e996abacaa09aed8a1716931ca1184.jpg","https://furniturecarpentry.com/wp-content/uploads/2026/02/Office-Wallpaper-Upgrade-1024x683.webp","https://i.pinimg.com/474x/74/ec/4b/74ec4b21552c4e582f102a4d067e53bd.jpg","https://i.pinimg.com/474x/8c/3f/76/8c3f768a6d12e06b17085138c8f97855.jpg"],wall:["https://furniturecarpentry.com/wp-content/uploads/2026/02/Office-Wallpaper-Upgrade-1024x683.webp","https://i.pinimg.com/474x/74/ec/4b/74ec4b21552c4e582f102a4d067e53bd.jpg","https://i.pinimg.com/474x/8c/3f/76/8c3f768a6d12e06b17085138c8f97855.jpg","https://i.pinimg.com/474x/27/c5/9c/27c59cfb3e8efdac4fa4c6f7f6728b5c.jpg","https://i.pinimg.com/474x/f6/e9/96/f6e996abacaa09aed8a1716931ca1184.jpg"],ps:["https://i.pinimg.com/736x/9a/91/69/9a9169b9124c3cd202ea1975cb1c3dfb.jpg","https://i.pinimg.com/736x/a0/f1/f3/a0f1f3b0856210b38b69164a2c417784.jpg","https://i.pinimg.com/474x/27/c5/9c/27c59cfb3e8efdac4fa4c6f7f6728b5c.jpg","https://i.pinimg.com/474x/f6/e9/96/f6e996abacaa09aed8a1716931ca1184.jpg","https://i.pinimg.com/474x/74/ec/4b/74ec4b21552c4e582f102a4d067e53bd.jpg"]};
 let PRODUCTS=[
-{id:1,name:"Zebra Blinds",cat:"Blinds",price:130,imgs:IMGS.blinds,desc:"Zebra Blinds • Size selector below"},
-{id:2,name:"Roller Blinds",cat:"Blinds",price:150,imgs:IMGS.blinds,desc:"Roller Blinds • Size selector below"},
-{id:3,name:"Venetian Blinds",cat:"Blinds",price:180,imgs:IMGS.blinds,desc:"Venetian Blinds • Size selector below"},
+{id:1,name:"Zebra Blinds",cat:"Blinds",price:130,imgs:IMGS.blinds,desc:"Zebra Blinds • Pick Size Below"},
+{id:2,name:"Roller Blinds",cat:"Blinds",price:150,imgs:IMGS.blinds,desc:"Roller Blinds • Pick Size Below"},
+{id:3,name:"Venetian Blinds",cat:"Blinds",price:180,imgs:IMGS.blinds,desc:"Venetian Blinds • Pick Size Below"},
 {id:4,name:"Square Floor Tiles",cat:"Flooring",price:360,imgs:IMGS.floor,desc:"Square Floor • 5 pictures"},
 {id:5,name:"Rectangular Plank Floor",cat:"Flooring",price:399,imgs:IMGS.floor,desc:"Plank Floor • 5 pictures"},
 {id:6,name:"Classic Wallpaper",cat:"Wallpaper",price:59,imgs:IMGS.wall,desc:"Wallpaper • 40 Designs W-01 to W-40",wallpaper:true},
@@ -82,10 +95,13 @@ const circlesEl=document.getElementById("circles");
 CIRCLES.forEach(c=>{const d=document.createElement("div");d.className="circle-item";d.innerHTML=`<img src="${c.img}"><p>${c.name}</p><span>${c.price}</span>`;d.onclick=()=>{currentCat=c.filter;searchEl.value=c.search;renderFilters();render();document.querySelectorAll(".circle-item").forEach(x=>x.classList.remove("active"));d.classList.add("active");document.getElementById("grid").scrollIntoView({behavior:"smooth"});};circlesEl.appendChild(d);});
 function renderFilters(){let cats=["All","Blinds","Flooring","Wallpaper","Adhesives","Gaming"];document.getElementById("filters").innerHTML=cats.map(c=>`<button class="${c===currentCat?'active':''}" onclick="currentCat='${c}';searchEl.value='';renderFilters();render()">${c}</button>`).join("")}
 function render(){let q=searchEl.value.toLowerCase();let list=PRODUCTS.filter(p=>(currentCat==="All"||p.cat===currentCat)&&(p.name.toLowerCase().includes(q)||p.desc.toLowerCase().includes(q)));
-document.getElementById("grid").innerHTML=list.map((p,i)=>`<div class="card"><img class="main" id="main-${p.id}" src="${p.imgs[0]}"><div class="thumbs">${p.imgs.map((im,idx)=>`<img src="${im}" class="${idx===0?'sel':''}" onclick="document.getElementById('main-${p.id}').src='${im}';this.parentElement.querySelectorAll('img').forEach(x=>x.classList.remove('sel'));this.classList.add('sel')">`).join("")}</div><div class="b"><span class="badge">${p.cat}</span><h4 style="margin:6px 0">${p.name}</h4><p style="font-size:12px;color:#555;margin:0">${p.desc}</p>${p.cat==="Blinds"?`<select id="size-${p.id}"><option>Small</option><option>Medium</option><option>Large</option><option>Extra Large</option></select>`:""}${p.wallpaper?`<div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:6px">${Array.from({length:40},(_,k)=>`<button class="wall-btn" onclick="this.parentElement.querySelectorAll('button').forEach(b=>b.classList.remove('sel'));this.classList.add('sel')">W-${String(k+1).padStart(2,'0')}</button>`).join("")}</div>`:""}<div class="price">GH₵${p.price}</div><button class="add" onclick="addToCart(${p.id})">Add to Cart</button><a class="wa" href="https://wa.me/233598664714?text=${encodeURIComponent('Hi Meg! I want '+p.name+' GH₵'+p.price)}" target="_blank">Order on WhatsApp</a></div></div>`).join("")}
-function addToCart(id){let p=PRODUCTS.find(x=>x.id===id);cart.push(p);document.getElementById("cartCount").innerText=cart.length;alert(p.name+" added!")}
-function openCart(){document.getElementById("drawer").style.display="block";let tot=cart.reduce((s,p)=>s+p.price,0);document.getElementById("cartItems").innerHTML=cart.map(p=>`<p>${p.name} - GH₵${p.price}</p>`).join("")||"<p>Cart empty</p>";document.getElementById("cartTotal").innerHTML="<b>Total: GH₵"+tot+"</b>"}
+document.getElementById("grid").innerHTML=list.map(p=>`<div class="card" id="card-${p.id}"><img class="main" id="main-${p.id}" src="${p.imgs[0]}"><div class="thumbs">${p.imgs.map((im,idx)=>`<img src="${im}" class="${idx===0?'sel':''}" onclick="document.getElementById('main-${p.id}').src='${im}';this.parentElement.querySelectorAll('img').forEach(x=>x.classList.remove('sel'));this.classList.add('sel')">`).join("")}</div><div class="b"><span class="badge">${p.cat}</span><h4 style="margin:6px 0">${p.name}</h4><p style="font-size:12px;color:#555;margin:0">${p.desc}</p>${p.cat==="Blinds"?`<select id="size-${p.id}"><option>Small</option><option>Medium</option><option>Large</option><option>Extra Large</option></select>`:""}${p.wallpaper?`<div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:6px">${Array.from({length:40},(_,k)=>`<button class="wall-btn" onclick="this.parentElement.querySelectorAll('button').forEach(b=>b.classList.remove('sel'));this.classList.add('sel')">W-${String(k+1).padStart(2,'0')}</button>`).join("")}</div>`:""}<div class="price">GH₵${p.price}</div><button class="add" onclick="addToCart(${p.id})">Add to Cart</button><a class="wa" href="https://wa.me/233598664714?text=${encodeURIComponent('Hi Meg! I want '+p.name+' GH₵'+p.price)}" target="_blank">Order on WhatsApp</a></div></div>`).join("")}
+function addToCart(id){let p=PRODUCTS.find(x=>x.id===id);let sizeEl=document.getElementById("size-"+id);let size=sizeEl?sizeEl.value:"";let wEl=document.querySelector(`#card-${id} .wall-btn.sel`);let wdesign=wEl?wEl.innerText:"";let label=p.name+(size?` (${size})`:"")+(wdesign?` - ${wdesign}`:"");let found=cart.find(c=>c.label===label);if(found){found.qty++}else{cart.push({label:label,price:p.price,qty:1})}updateCart();alert(label+" added!")}
+function updateCart(){let count=cart.reduce((s,c)=>s+c.qty,0);document.getElementById("cartCount").innerText=count}
+function openCart(){document.getElementById("drawer").style.display="block";let sub=cart.reduce((s,c)=>s+c.price*c.qty,0);let delivery=cart.length===0?0:(sub>=1000?0:30);let total=sub+delivery;document.getElementById("cartItems").innerHTML=cart.map((c,i)=>`<div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee;padding:8px 0"><div><b>${c.label}</b><br><span style="color:#FF6A00;font-weight:800">GH₵${c.price} x ${c.qty} = GH₵${c.price*c.qty}</span></div><div><button onclick="changeQty(${i},-1)">-</button> <b>${c.qty}</b> <button onclick="changeQty(${i},1)">+</button> <button onclick="removeItem(${i})" style="color:red">✕</button></div></div>`).join("")||"<p>Cart empty</p>";document.getElementById("cartTotal").innerHTML=`Subtotal: GH₵${sub}<br>Delivery (Accra): GH₵${delivery} ${sub>=1000?'(FREE - Order over GH₵1000)':''}<br><b>Total: GH₵${total}</b><br><span style="font-size:12px">Kantamanto Pickup = FREE • Chat Meg E for other areas</span>`}
+function changeQty(i,d){cart[i].qty+=d;if(cart[i].qty<=0)cart.splice(i,1);updateCart();openCart()}
+function removeItem(i){cart.splice(i,1);updateCart();openCart()}
 function closeCart(){document.getElementById("drawer").style.display="none"}
-function checkout(){let txt=cart.map(p=>p.name+" GH₵"+p.price).join("%0A");window.open("https://wa.me/233598664714?text=Hi%20Meg!%20My%20Order:%0A"+txt,"_blank")}
+function checkout(){let txt=cart.map(c=>c.label+" x"+c.qty+" = GH₵"+(c.price*c.qty)).join("%0A");let sub=cart.reduce((s,c)=>s+c.price*c.qty,0);let del=sub>=1000?0:30;window.open("https://wa.me/233598664714?text=Hi%20Meg!%20My%20Order:%0A"+txt+"%0A%0ADelivery: GH₵"+del+"%0ATotal: GH₵"+(sub+del),"_blank")}
 renderFilters();render();
 </script></body></html>
